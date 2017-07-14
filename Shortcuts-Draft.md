@@ -1,0 +1,24 @@
+## Sources List Shortcuts (only active when a source is selected):
+#### General
+* Copy Source: Ctrl+C
+* Paste Source: Ctrl+V
+* Remove Source: Del
+
+#### Order
+* Move source up in sources list: Ctrl+Up
+* Move source down in sources list: Ctrl+Down
+* Move source to top of sources list: Ctrl+Home
+* Move source to bottom of sources list: Ctrl+End
+
+#### Transform
+* Edit transform: Ctrl+E
+* Reset transform: Ctrl+R
+* Fit to screen: Ctrl+F
+* Stretch to screen: Ctrl+S
+* Center to screen: Ctrl+D
+
+## Preview Window (only active when a bounding box is selected in the preview window):
+* Nudge source up: Up arrow
+* Nudge source down: Down arrow
+* Nudge source left: Left arrow
+* Nudge source right: Right arrow
