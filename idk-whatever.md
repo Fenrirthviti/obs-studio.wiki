@@ -27,3 +27,11 @@ Jim currently deals with much of this process on his own, and getting a grasp fo
 # Application Process
 
 All volunteers would be required to apply. They would need to demonstrate a commitment to the community, strong desire to help others, as well as a positive attitude and thick skin to deal with any difficult end users or situations that may arise. Strong writing skills are a definite plus, but not required. All applicants would be selected based on demonstrated merits, and all final approvals would pass by Jim (unless otherwise deferred). Application process would include, but not limit to, a sample bug report, contributions to other projects/communities, support situations handled, etc.
+
+# Caveats
+
+Making this its own section as it should be stressed as much as possible:
+* ***Participation will not offer preferential treatment.***
+* All users are on a volunteer basis, and a public list will be maintained. Any volunteers found in violation of the spirit of collaboration and overall being excellent to each other will be removed.
+* Application does not guarantee entry. Every applicant is reviewed on an individual basis, and approvals could come by either unanimous decision from current stakeholders, or a majority vote. TBD.
+* I'll add more stuff here as(if) the discussion progresses.
