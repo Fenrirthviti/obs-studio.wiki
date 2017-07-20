@@ -14,6 +14,7 @@ Jim currently deals with much of this process on his own, and getting a grasp fo
 * Individuals who obtain public feedback on issues, alternatives and or decisions. A very strong understanding of the program, challenges, and a basic coding knowledge would be required.
 * Work directly with the public throughout the process to ensure that the public concerns and aspirations are consistently understood and considered.
 * Blog updates could be handled by this tier.
+* There is potential to start documentation for OBS' code here as well.
 * These would be volunteer community reps that can reach out to a larger user base for detailed feedback that can be distilled in a standard format for developers and other contributors.
 * Their commitment is to keep our other tiers and communities informed, listen to and acknowledge concerns and aspirations, and provide feedback on how public input influenced the decision. Additionally, ensure that concerns and aspirations are directly reflected in the alternatives developed.
 * These individuals would be trusted to speak on behalf of the project, and provide direct feedback, but all major decisions would lie with those who are approved to Collaborate.
