@@ -1,0 +1,16 @@
+What's new in 20.0.0?
+
+- New theme
+- VLC Network Caching
+- Defaults button in filters/sources
+- Lcoking of scene items
+- Decklink auto feature
+- Zoom the preview with scroll
+- Audio clipping visual notification
+- Stinger transitions
+- --multi flag
+- Modular UI
+- FTL support
+- Twitch "Auto" selection
+- AMF update
+- Slideshow updates
