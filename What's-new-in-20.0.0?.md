@@ -3,7 +3,7 @@ What's new in 20.0.0?
 - New theme
 - VLC Network Caching
 - Defaults button in filters/sources
-- Lcoking of scene items
+- Locking of scene items (sources)
 - Decklink auto feature
 - Zoom the preview with scroll
 - Audio clipping visual notification
