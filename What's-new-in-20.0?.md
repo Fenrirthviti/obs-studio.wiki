@@ -91,23 +91,47 @@ Often times it's hard to keep track of audio levels when streaming or recording.
 
 ### Stinger transitions
 
-TODO CAUSE THESE LOOK LIKE SHIT OVER RDP CAN'T CAPTURE WELL
+Another new feature this version is the ability to do Stinger Transitions. For those not up to speed with the industry terminology, a stinger transition can be easiest explained by the following:
+
+[Stinger Kaboom](https://pub.rachni.com/img/obs-stinger-KABOOOOOOOM.gif)
+
+I had to leave it as an external link to preserve the epicness of such a powerful tool. 
+
+So, what's going on here? It's pretty simple to set up. First, you'll want to get a video file that has transparency (technically not required, but strongly encouraged). Then, add a new transition in OBS.
+
+![Stinger Add](https://pub.rachni.com/img/obs-stinger-add.gif)
+
+We add the new transition and name it what we want. Then, for the Stinger we have to select the source video file and the exact moment during the video that we want the transition (a cut) to actually occur. This is usually timed to be the exact moment the entire screen is filled with the stinger. In this example, I knew that 2400ms (2.4 seconds) in to the explosion, the whole screen is filled with smoke and it masks the actual cut. This makes for a nice, smooth, animated transition!
 
 ***
 
 ### FTL support
 
-Source Updates
+Lastly, but certainly not least, we have been working with Microsoft to bring their FTL streaming protocol technology natively in to OBS. First introduced as part of Mixer (formerly known as Beam), FTL is a streaming protocol that allows for sub-second latency to your viewers. That means the experience is like you are sitting next to them and watching them play in real time. Very cool stuff! Currently, FTL support is currently only supported by the Mixer platform.
+
+***
+
+## Source Updates
 - VLC Network Caching
 - Decklink auto feature
 - Slideshow updates
 
-General Updates
+## General Updates
 - --multi flag
 - Fullscreen Projector now in view menu
 - Twitch "Auto" selection
 - AMF update
 
-Bug Fixes
-- Unsupported GPU crash
-- Settings window size fix
+## Bug Fixes
+
+As with any update, there are a lot of small bug fixes, and they can be found in the full patch notes. Some of them are a bit more interesting than others, and I'll explain a few of the more noticeable fixes that have been finished.
+
+### Settings window size fix
+
+Up until now, the OBS settings window has had a fixed minimum height and width, which is slightly larger than a 720p display. While most displays are 1080p or higher, there are still quite a few people using 720p displays as secondary displays to keep an eye on OBS, or other reasons. In OBS 20.0, the minimum size of the settings window has been reduced to 700x512 to accommodate smaller displays. This was determined to be the smallest size that the settings window could be without interfering with usability.
+
+***
+
+### Unsupported GPU crash
+
+In a few rare cases when trying to launch OBS on older hardware that did not support the minimum requirements for OBS, it would simply crash at startup instead of providing the proper "Failed to initialize video" message that had a better explanation to the use on what the issue was. This was frustrating for both the community support helpers and for end users because a crash generally indicates there's something that can be fixed, when in this case it was simply unsupported hardware.
