@@ -1,5 +1,6 @@
 # What's new in 20.0?
 
+OBS version 20.0.0 has landed! A major release is always accompanied by new features, updates, bug fixes, and more. The full patch notes can be found [here](https://github.com/jp9000/obs-studio/releases/tag/20.0.0). In this post, I will be going over the major feature additions, source updates, general additions, and a few bug fixes. This will hopefully be the first of many more informative posts to come!
 
 ## New Features
 
