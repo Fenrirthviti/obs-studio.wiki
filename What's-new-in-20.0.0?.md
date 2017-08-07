@@ -2,6 +2,7 @@ What's new in 20.0.0?
 
 - New theme
 - VLC Network Caching
+- Fullscreen Projector now in view menu
 - Defaults button in filters/sources
 - Locking of scene items (sources)
 - Decklink auto feature
