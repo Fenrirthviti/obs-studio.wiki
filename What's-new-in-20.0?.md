@@ -132,8 +132,6 @@ As with any update, there are a lot of small bug fixes, and they can be found in
 
 Up until now, the OBS settings window has had a fixed minimum height and width, which is slightly larger than a 720p display. While most displays are 1080p or higher, there are still quite a few people using 720p displays as secondary displays to keep an eye on OBS, or other reasons. In OBS 20.0, the minimum size of the settings window has been reduced to 700x512 to accommodate smaller displays. This was determined to be the smallest size that the settings window could be without interfering with usability.
 
-***
-
 ### Unsupported GPU crash
 
-In a few rare cases when trying to launch OBS on older hardware that did not support the minimum requirements for OBS, it would simply crash at startup instead of providing the proper "Failed to initialize video" message that has a better explanation to the user on what the issue was. This was frustrating for both the community support helpers and for end users because a crash generally indicates there's something that can be fixed, when in this case it was simply unsupported hardware.
+In a few rare cases when trying to launch OBS on older hardware that did not support the minimum requirements for OBS, it would simply crash at startup instead of providing the proper "Failed to initialize video" message that has a better explanation for the user on what the issue was. This was frustrating for both the community support helpers and for end users because a crash generally indicates there's something that can be fixed, when in this case it was simply unsupported hardware.
