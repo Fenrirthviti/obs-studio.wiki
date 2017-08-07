@@ -136,4 +136,4 @@ Up until now, the OBS settings window has had a fixed minimum height and width, 
 
 ### Unsupported GPU crash
 
-In a few rare cases when trying to launch OBS on older hardware that did not support the minimum requirements for OBS, it would simply crash at startup instead of providing the proper "Failed to initialize video" message that had a better explanation to the use on what the issue was. This was frustrating for both the community support helpers and for end users because a crash generally indicates there's something that can be fixed, when in this case it was simply unsupported hardware.
+In a few rare cases when trying to launch OBS on older hardware that did not support the minimum requirements for OBS, it would simply crash at startup instead of providing the proper "Failed to initialize video" message that has a better explanation to the user on what the issue was. This was frustrating for both the community support helpers and for end users because a crash generally indicates there's something that can be fixed, when in this case it was simply unsupported hardware.
