@@ -33,7 +33,7 @@ You can even hide any objects that you no longer wish to see by clicking the X i
 
 ![Closing and opening](https://pub.rachni.com/img/2017-08-07_15-17-06.gif)
 
-We hope that you enjoy this new level of customization that is now possible in OBS. Don't forget that once you have things set the way you like, you can lock everything into place from the View menu to avoid accidentally moving something around.
+We hope that you enjoy this new level of customization that is now possible in OBS. Don't forget that once you have things set the way you like, you can lock everything into place from the View menu to avoid accidentally moving something around. If an object is already undocked, however, locking will only prevent it from being closed. You can move it around and it can still be docked back to the main window.
 
 ***
 ### New theme
