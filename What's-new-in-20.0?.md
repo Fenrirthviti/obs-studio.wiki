@@ -10,7 +10,7 @@ When you first launch OBS, it might not look that much different:
 
 ![OBS First Launch](https://pub.rachni.com/img/obs64_2017-08-07_14-29-55.png)
 
-But if we take a peak at the View menu...
+But if we take a peek at the View menu...
 
 ![View Menu](https://pub.rachni.com/img/2017-08-07_14-31-14.png)
 
