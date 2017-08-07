@@ -101,7 +101,7 @@ So, what's going on here? It's pretty simple to set up. First, you'll want to ge
 
 ![Stinger Add](https://pub.rachni.com/img/obs-stinger-add.gif)
 
-We add the new transition and name it what we want. Then, for the Stinger we have to select the source video file and the exact moment during the video that we want the transition (a cut) to actually occur. This is usually timed to be the exact moment the entire screen is filled with the stinger. In this example, I knew that 2400ms (2.4 seconds) in to the explosion, the whole screen is filled with smoke and it masks the actual cut. This makes for a nice, smooth, animated transition!
+We add the new transition and name it what we want. Then, we have to select the source video file and the exact moment during the video that we want the transition (a cut) to actually occur. This is usually timed to be the exact moment the entire screen is filled with the stinger. In this example, I knew that 2400ms (2.4 seconds) into the explosion, the whole screen is filled with smoke and it masks the actual cut. This makes for a nice, smooth, animated transition!
 
 ***
 
