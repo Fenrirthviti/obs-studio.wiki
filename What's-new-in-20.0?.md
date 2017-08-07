@@ -3,7 +3,7 @@
 
 ## New Features
 
-The first, and likely most noticeable, change in version 20.0.0 is the migration from a static to modular UI. This means that all the objects in the main OBS window can be moved around and even combined.
+### Modular UI
 
 When you first launch OBS, it might not look that much different:
 
@@ -13,7 +13,7 @@ But if we take a peak at the View menu...
 
 ![View Menu](https://pub.rachni.com/img/2017-08-07_14-31-14.png)
 
-We see some interesting new options! First step is to unlock the UI by un-checking "Lock UI" from the View menu. Now, you can see that there are a few more icons that weren't there before on the different sections of the main OBS window.
+We see some interesting new options! To take advantage of this awesome new UI, first you need to unlock it by un-checking "Lock UI" from the View menu. Now, you can see that there are a few more icons that weren't there before on the different sections of the main OBS window.
 
 ![Scenes Unlocked](https://pub.rachni.com/img/obs64_2017-08-07_14-33-32.png)
 
@@ -29,14 +29,73 @@ To move any undocked window back inside the main OBS window, simply drag it back
 
 ![Redocking](https://pub.rachni.com/img/obs-modular-ui.gif)
 
+You can even hide any objects that you no longer wish to see by clicking the X icon. But don't worry, if you accidentally close them, you can reopen them from the View menu or by right-clicking on the title bar of any other object in the UI. You can also toggle them off this way.
 
-- New theme
-- Defaults button in filters/sources
-- Locking of scene items (sources)
-- Zoom the preview with scroll
-- Audio clipping visual notification
-- Stinger transitions
-- FTL support
+![Closing and opening](https://pub.rachni.com/img/2017-08-07_15-17-06.gif)
+
+We hope that you enjoy this new level of customization that is now possible in OBS. Don't forget that once you have things set the way you like, you can lock everything into place from the View menu to avoid accidentally moving something around.
+
+***
+### New theme
+
+The next new feature is something that I am personally quite fond of. A new theme! Gone are the days of boring black and white or white and black, followed by some blue and maybe a hint of green. Check out the new theme, called Rachni.
+
+![Rachni Theme](https://pub.rachni.com/img/obs64_2017-08-07_15-22-07.png)
+
+In addition to making OBS much more pleasant to look at, the theme itself is very well documented, and should be a great base for other users to start creating their own themes. It's really quite simple, and nearly all the objects you would want to change are listed in the theme itself, with comments. Check it out, and be sure to share on the forums anything you come up with.
+
+***
+
+### Defaults button in filters/sources
+
+All sources and filters now have a Defaults button, which will reset all the settings back to their default values. This one might seem like a minor change, but it's been highly requested and can be very useful when testing out new settings on any sources or filters. Now you don't have to delete and re-add, when a simple reset to defaults would accomplish the same thing.
+
+***
+
+### Locking of sources
+
+Ever been adjusting your scene layout, only to accidentally misclick and move the wrong image, totally screwing up the 15 minutes you spent getting it into the absolutely pixel perfect position? Well no more! Now all sources in OBS can be locked in place, preventing them from being moved in the preview window. You will see a new Lock icon next to each source in the list, and just like with visibility toggle, you just click on it to lock or unlock.
+
+* Unlocked: ![Unlocked Source](https://pub.rachni.com/img/obs64_2017-08-07_15-30-22.png)
+* Locked: ![Locked Source](https://pub.rachni.com/img/obs64_2017-08-07_15-31-05.png)
+
+***
+
+### Preview Zooming
+
+Often times, we can't have the OBS window set to show the true size of what we are capturing. Even on a 1080p display, showing a 1080p source in the OBS window will be slightly scaled. To get around this, there are scaling options for the preview itself which can be accessed by right-clicking on the preview window.
+
+![Preview Scaling Options](https://pub.rachni.com/img/obs64_2017-08-07_15-34-51.png)
+
+If either Scale to Canvas or Output is selected, the preview will show in the actual size of either the canvas resolution (the amount of space in the preview itself to place sources), or the output resolution (what your viewers/recording will see). As you can see here, capturing a 1080p window and then viewing it in the default preview means I can't see any of the text, and it would be hard for me to tell if there were any issues with the actual readability of the output.
+
+![Unscaled Preview](https://pub.rachni.com/img/obs64_2017-08-07_15-37-11.png)
+
+However, I can change the preview scaling to show the actual output size, and suddenly:
+
+![Scaled Preview](https://pub.rachni.com/img/obs64_2017-08-07_15-40-47.png)
+
+Now you can see exactly what the output will be. It used to be annoying to change between these different scaling sizes, and now you can simply hold the space bar and zoom in and out (a hand will appear to indicate you can) with your mouse scroll wheel, in addition to being able to pan around the preview to view any area you like by clicking and dragging. It should be noted that this is changing how it looks *to you*, and not to the stream/recording. If you don't have the hand icon when you hold space bar, make sure you set either the canvas or output scaling mode, and it's not still set to scale to window.
+
+![Zoooooooom!](https://pub.rachni.com/img/2017-08-07_15-46-52.gif)
+
+***
+
+### Audio clipping visual notification
+
+Often times it's hard to keep track of audio levels when streaming or recording. In OBS 18.0.0, the Audio Monitoring feature was added to allow you to keep track of sources and their levels while in use. Sometimes, however, those sources could peak out and you wouldn't notice with just audio monitoring alone (due to gain filters or other audio adjustments along the way). Now, any peaking audio will change the bar of the mixer volume level to a red color, to indicate it's peaking.
+
+![Peaking Audio](https://pub.rachni.com/img/2017-08-07_15-51-41.gif)
+
+***
+
+### Stinger transitions
+
+TODO CAUSE THESE LOOK LIKE SHIT OVER RDP CAN'T CAPTURE WELL
+
+***
+
+### FTL support
 
 Source Updates
 - VLC Network Caching
