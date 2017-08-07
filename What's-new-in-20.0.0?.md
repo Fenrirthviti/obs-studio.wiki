@@ -15,3 +15,5 @@ What's new in 20.0.0?
 - Twitch "Auto" selection
 - AMF update
 - Slideshow updates
+
+- Unsupported GPU crash
