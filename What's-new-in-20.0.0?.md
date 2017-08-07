@@ -17,3 +17,4 @@ What's new in 20.0.0?
 - Slideshow updates
 
 - Unsupported GPU crash
+- Settings window size fix
