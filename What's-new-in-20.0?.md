@@ -95,6 +95,7 @@ Often times it's hard to keep track of audio levels when streaming or recording.
 Another new feature this version is the ability to do Stinger Transitions. For those not up to speed with the industry terminology, a stinger transition can be easiest explained by the following:
 
 [Stinger Kaboom](https://pub.rachni.com/img/obs-stinger-KABOOOOOOOM.gif)
+![Stinger Kaboom](https://pub.rachni.com/img/obs-stinger-KABOOOOOOOM.gif)
 
 I had to leave it as an external link to preserve the epicness of such a powerful tool. 
 
