@@ -128,7 +128,7 @@ Fullscreen Projector options have been added to the tray icon for the preview, s
 
 Twitch server selection has been updated to include an **Auto** option. This option will automatically test and select the best Twitch ingest server for you to use at that time, leveraging an API provided by Twitch themselves.
 
-No update would be complete without another update to the AMD AMF plugin. This update brings full compatibility with the latest 17.2.2 driver from AMD, as well as lots of bug fixes, performance enhancements, and updates for HEVC recording and the default presets. Full patch notes for AMF can always be found here: https://obsproject.com/forum/resources/amd-advanced-media-framework-encoder-plugin-for-obs-studio.427/updates
+No update would be complete without an update to the AMD AMF plugin. This update brings full compatibility with the latest 17.2.2 driver from AMD, as well as lots of bug fixes, performance enhancements, and updates for HEVC recording and the default presets. Full patch notes for AMF can always be found here: https://obsproject.com/forum/resources/amd-advanced-media-framework-encoder-plugin-for-obs-studio.427/updates
 
 ## Bug Fixes
 
