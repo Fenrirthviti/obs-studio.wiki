@@ -94,7 +94,7 @@ Often times it's hard to keep track of audio levels when streaming or recording.
 
 Another new feature this version is the ability to do Stinger Transitions. For those not up to speed with the industry terminology, a stinger transition can be easiest explained by the following:
 
-![Stinger Kaboom](https://pub.rachni.com/img/obs-stinger-add.gif)
+![Kabooooom!](https://pub.rachni.com/img/obs-stinger-add.gif)
 
 So, what's going on here? It's pretty simple to set up. First, you'll want to get a video file that has transparency (technically not required, but strongly encouraged). Then, we add the new transition and name it what we want. We can now select the source video file and the exact moment during the video that we want the transition (a cut) to actually occur. This is usually timed to be the moment the entire screen is filled with the stinger. In this example, I knew that 2400ms (2.4 seconds) into the explosion animation, the whole screen is filled with smoke and it masks the actual cut. This makes for a nice, smooth, animated transition. You can also change the transition timing to happen on a specific frame of the video, instead of being time based. This can really help you fine tune your stingers.
 
