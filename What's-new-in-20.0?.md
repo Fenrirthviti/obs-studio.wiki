@@ -43,7 +43,7 @@ The next new feature is something that I am personally quite fond of. A new them
 
 ![Rachni Theme](https://pub.rachni.com/img/obs64_2017-08-07_15-22-07.png)
 
-In addition to making OBS much more pleasant to look at, the theme itself is very well documented, and should be a great base for other users to start creating their own themes. It's really quite simple, and nearly all the objects you would want to change are listed in the theme itself, with comments. Check it out, and be sure to share on the forums anything you come up with. Currently, there are a few minor known issues with the addition of the Modular UI, but they will be addressed shortly.
+In addition to making OBS much more pleasant to look at, the theme itself is very well documented and should be a great base for other users to start creating their own themes. It's really quite simple, and nearly all the objects you would want to change are listed in the theme itself with comments. Check it out, and be sure to share on the forums anything you come up with. Currently, there are a few minor known issues with the addition of the Modular UI, but they will be addressed shortly.
 
 ***
 
@@ -53,9 +53,9 @@ All sources and filters now have a Defaults button, which will reset all the set
 
 ***
 
-### Locking of sources
+### Source locking
 
-Ever been adjusting your scene layout, only to accidentally misclick and move the wrong image, totally screwing up the 15 minutes you spent getting it into the absolutely pixel perfect position? Well no more! Now all sources in OBS can be locked in place, preventing them from being moved in the preview window. You will see a new Lock icon next to each source in the list, and just like with visibility toggle, you just click on it to lock or unlock.
+Ever been adjusting your scene layout only to accidentally misclick and move the wrong image, totally screwing up the 15 minutes you spent getting it into the absolutely pixel perfect position? Well no more! Now all sources in OBS can be locked in place, preventing them from being moved in the preview window. You will see a new Lock icon next to each source in the list, and just like with visibility toggle, you just click on it to lock or unlock. Locking will not prevent you from deleting a source, so still be wary of the delete key.
 
 * Unlocked: ![Unlocked Source](https://pub.rachni.com/img/obs64_2017-08-07_15-30-22.png)
 * Locked: ![Locked Source](https://pub.rachni.com/img/obs64_2017-08-07_15-31-05.png)
@@ -68,7 +68,7 @@ Often times, we can't have the OBS window set to show the true size of what we a
 
 ![Preview Scaling Options](https://pub.rachni.com/img/obs64_2017-08-07_15-34-51.png)
 
-If either Scale to Canvas or Output is selected, the preview will show in the actual size of either the canvas resolution (the amount of space in the preview itself to place sources), or the output resolution (what your viewers/recording will see). As you can see here, capturing a 1080p window and then viewing it in the default preview means I can't see any of the text, and it would be hard for me to tell if there were any issues with the actual readability of the output.
+If a scaling option is selected from the Preview Scaling menu, the preview will show in the actual size of either the Canvas resolution (the amount of space in the preview itself to place sources), or the Output resolution (what your viewers/recording will see). As you can see here, capturing a 1080p window and then viewing it in the default preview means I can't see any of the text, and it would be hard for me to tell if there were any issues with the actual readability of the output.
 
 ![Unscaled Preview](https://pub.rachni.com/img/obs64_2017-08-07_15-37-11.png)
 
