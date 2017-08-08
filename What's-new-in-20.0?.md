@@ -114,9 +114,25 @@ Lastly, but certainly not least, we have been working with Microsoft to bring th
 ***
 
 ## Source Updates
-- VLC Network Caching
-- Decklink auto feature
-- Slideshow updates
+
+Several sources received updates this version, some major, some minor.
+
+First up, the VLC source has a new option to allow you to select how much network caching will be used for any network-based sources (i.e. streams, ipcam feeds, etc.). It can be found at the bottom of the source properties.
+
+![VLC Network Caching Option](https://pub.rachni.com/img/obs64_2017-08-07_19-22-13.png)
+
+The Decklink/Blackmagic source gets another nice feature to follow up from the audio channel updates in version 19.0. This time, we finally have auto-detection of video formats! No more fiddling with the giant list of supported formats hoping to stumble on the correct options. I can personally attest that this new source feature works like a charm.
+
+Finally, and the most significant of the updates this patch, is the Image Slideshow source. There are a ton of new features here.
+
+* Ability to hide the source or disable looping after all images are played
+* Options to select visibility behavior.
+  * Stop when not visible, restart when visible
+  * Pause when not visible, unpause when visible
+  * Always play even when not visible
+* Hotkey controlled mode
+
+The last option has been long requested, and now it is finally possible to manually control the image slideshow with hotkeys. You can toggle play/pause, restart, stop, show next slide, and show previous slide.
 
 ## General Updates
 
@@ -141,3 +157,11 @@ Up until now, the OBS settings window has had a fixed minimum height and width, 
 ### Unsupported GPU crash
 
 In a few rare cases when trying to launch OBS on older hardware that did not support the minimum requirements for OBS, it would simply crash at startup instead of providing the proper "Failed to initialize video" message that has a better explanation for the user on what the issue was. This was frustrating for both the community support helpers and for end users because a crash generally indicates there's something that can be fixed, when in this case it was simply unsupported hardware.
+
+***
+
+## Final Thoughts
+
+We here in the OBS Community thank everyone for your continued support of the project. We can't wait to see the cool things you all create with the new features being added this version. If you have any issues, questions, or need help with anything, our [forums](https://obsproject.com/forum/) and [chat](https://obsproject.com/chat/) are open 24/7. Though, we do need sleep sometimes, so someone might not be around right away. 
+
+Happy creating!
