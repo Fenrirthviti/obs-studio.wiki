@@ -96,15 +96,13 @@ Another new feature this version is the ability to do Stinger Transitions. For t
 
 ![Stinger Kaboom](https://pub.rachni.com/img/obs-stinger-add.gif)
 
-I had to leave it as an external link to preserve the epicness of such a powerful tool. 
-
-So, what's going on here? It's pretty simple to set up. First, you'll want to get a video file that has transparency (technically not required, but strongly encouraged). Then, we add the new transition and name it what we want. We can now select the source video file and the exact moment during the video that we want the transition (a cut) to actually occur. This is usually timed to be the moment the entire screen is filled with the stinger. In this example, I knew that 2400ms (2.4 seconds) into the explosion animation, the whole screen is filled with smoke and it masks the actual cut. This makes for a nice, smooth, animated transition!
+So, what's going on here? It's pretty simple to set up. First, you'll want to get a video file that has transparency (technically not required, but strongly encouraged). Then, we add the new transition and name it what we want. We can now select the source video file and the exact moment during the video that we want the transition (a cut) to actually occur. This is usually timed to be the moment the entire screen is filled with the stinger. In this example, I knew that 2400ms (2.4 seconds) into the explosion animation, the whole screen is filled with smoke and it masks the actual cut. This makes for a nice, smooth, animated transition. You can also change the transition timing to happen on a specific frame of the video, instead of being time based. This can really help you fine tune your stingers.
 
 ***
 
 ### FTL support
 
-Lastly, but certainly not least, we have been working with Microsoft to bring their FTL streaming protocol technology natively in to OBS. First introduced as part of Mixer (formerly known as Beam), FTL is a streaming protocol that allows for sub-second latency to your viewers. That means the experience is like you are sitting next to them and watching them play in real time. Very cool stuff! Currently, FTL support is currently only supported by the Mixer platform.
+Lastly, but certainly not least, Microsoft and the team at Mixer has been working hard to bring their FTL streaming protocol technology natively in to OBS. First introduced as part of Mixer (formerly known as Beam), FTL is a streaming protocol that allows for sub-second latency to your viewers. That means the experience is like you are sitting next to them and watching them play in real time. Very cool stuff! Currently, FTL support is only supported by the Mixer platform.
 
 ***
 
