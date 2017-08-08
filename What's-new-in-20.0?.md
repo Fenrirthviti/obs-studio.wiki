@@ -1,6 +1,6 @@
 # What's new in 20.0?
 
-OBS version 20.0.0 has landed! A major release is always accompanied by new features, updates, bug fixes, and more. The full patch notes can be found [here](https://github.com/jp9000/obs-studio/releases/tag/20.0.0). In this post, I will be going over the major feature additions, source updates, general additions, and a few bug fixes. This will hopefully be the first of many more informative posts to come!
+OBS version 20.0 has landed! A major release is always accompanied by new features, updates, bug fixes, and more. The full patch notes can be found [here](https://github.com/jp9000/obs-studio/releases/tag/20.0.0). In this post, I will be going over the major feature additions, source updates, general additions, and a few bug fixes. This will hopefully be the first of many more informative posts to come!
 
 ## New Features
 
@@ -68,7 +68,7 @@ Often times, we can't have the OBS window set to show the true size of what we a
 
 ![Preview Scaling Options](https://pub.rachni.com/img/obs64_2017-08-07_15-34-51.png)
 
-If a scaling option is selected from the Preview Scaling menu, the preview will show in the actual size of either the Canvas resolution (the amount of space in the preview itself to place sources), or the Output resolution (what your viewers/recording will see). As you can see here, capturing a 1080p window and then viewing it in the default preview means I can't see any of the text, and it would be hard for me to tell if there were any issues with the actual readability of the output.
+If a scaling option other than the default of Scale to Window is selected from the Preview Scaling menu, the preview will show in the actual size of either the Canvas resolution (the amount of space in the preview itself to place sources) or the Output resolution (what your viewers/recording will see). As you can see here, capturing a 1080p window and then viewing it in the default preview means I can't see any of the text, and it would be hard for me to tell if there were any issues with the actual readability of the output.
 
 ![Unscaled Preview](https://pub.rachni.com/img/obs64_2017-08-07_15-37-11.png)
 
@@ -102,7 +102,11 @@ So, what's going on here? It's pretty simple to set up. First, you'll want to ge
 
 ### FTL support
 
-Lastly, but certainly not least, Microsoft and the team at Mixer has been working hard to bring their FTL streaming protocol technology natively in to OBS. First introduced as part of Mixer (formerly known as Beam), FTL is a streaming protocol that allows for sub-second latency to your viewers. That means the experience is like you are sitting next to them and watching them play in real time. Very cool stuff! Currently, FTL support is only supported by the Mixer platform.
+Lastly, but certainly not least, Microsoft and the team at Mixer have been working hard to bring their FTL streaming protocol technology natively in to OBS. First introduced as part of Mixer (formerly known as Beam), FTL is a streaming protocol that allows for sub-second latency to your viewers. That means the experience is like you are sitting next to them and watching them play in real time. Very cool stuff! 
+
+And now you can use FTL from the main OBS client, without needing a separate install for the FTL-enabled version. Currently, the FTL protocol is only supported by the Mixer platform. To enable it, just select "Mixer.com - FTL" from the services list, and then set up your stream key as you would normally. OBS will take care of the rest.
+
+You can check out the Mixer platform at [mixer.com](https://mixer.com).
 
 ***
 
@@ -137,7 +141,7 @@ Fullscreen Projector options have been added to the tray icon for the preview, s
 
 Twitch server selection has been updated to include an **Auto** option. This option will automatically test and select the closest Twitch ingest server for you to use at that time, leveraging an API provided by Twitch themselves. Remember, closest may not mean best at that particular time.
 
-No update would be complete without an update to the AMD AMF plugin. This update brings full compatibility with the latest 17.2.2 driver from AMD, as well as lots of bug fixes, performance enhancements, and updates for HEVC recording and the default presets. Full patch notes for AMF can always be found here: https://obsproject.com/forum/resources/amd-advanced-media-framework-encoder-plugin-for-obs-studio.427/updates
+The AMD AMF plugin has also been updated this patch. This update brings full compatibility with the latest 17.2.2 driver from AMD, as well as lots of bug fixes, performance enhancements, and updates for HEVC recording and the default presets. Full patch notes for AMF can always be found here: https://obsproject.com/forum/resources/amd-advanced-media-framework-encoder-plugin-for-obs-studio.427/updates
 
 ## Bug Fixes
 
