@@ -119,10 +119,16 @@ Lastly, but certainly not least, we have been working with Microsoft to bring th
 - Slideshow updates
 
 ## General Updates
-- --multi flag
-- Fullscreen Projector now in view menu
-- Twitch "Auto" selection
-- AMF update
+
+There were quite a few general usability and quality of life updates in this version. All updates can be found in the full [patch notes](https://github.com/jp9000/obs-studio/releases/tag/20.0.0), but here are a few that stand out.
+
+In OBS 19.0, a change was implemented that warned users when they were launching OBS twice, as this was usually a mistake and not intended. Due to the requests of several users who use multiple instances in their workflow, we have added a launch flag that suppresses this warning. Just append "--multi" to the shortcut or command when launching OBS.
+
+Fullscreen Projector options have been added to the tray icon for the preview, so they can be quickly accessed when OBS is hidden to the tray.
+
+Twitch server selection has been updated to include an **Auto** option. This option will automatically test and select the best Twitch ingest server for you to use at that time, leveraging an API provided by Twitch themselves.
+
+No update would be complete without another update to the AMD AMF plugin. This update brings full compatibility with the latest 17.2.2 driver from AMD, as well as lots of bug fixes, performance enhancements, and updates for HEVC recording and the default presets. Full patch notes for AMF can always be found here: https://obsproject.com/forum/resources/amd-advanced-media-framework-encoder-plugin-for-obs-studio.427/updates
 
 ## Bug Fixes
 
