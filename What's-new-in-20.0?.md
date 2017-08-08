@@ -95,7 +95,6 @@ Often times it's hard to keep track of audio levels when streaming or recording.
 Another new feature this version is the ability to do Stinger Transitions. For those not up to speed with the industry terminology, a stinger transition can be easiest explained by the following:
 
 [Stinger Kaboom](https://pub.rachni.com/img/obs-stinger-KABOOOOOOOM.gif)
-![Stinger Kaboom](https://pub.rachni.com/img/obs-stinger-KABOOOOOOOM.gif)
 
 I had to leave it as an external link to preserve the epicness of such a powerful tool. 
 
@@ -142,7 +141,7 @@ In OBS 19.0, a change was implemented that warned users when they were launching
 
 Fullscreen Projector options have been added to the tray icon for the preview, so they can be quickly accessed when OBS is hidden to the tray.
 
-Twitch server selection has been updated to include an **Auto** option. This option will automatically test and select the best Twitch ingest server for you to use at that time, leveraging an API provided by Twitch themselves.
+Twitch server selection has been updated to include an **Auto** option. This option will automatically test and select the closest Twitch ingest server for you to use at that time, leveraging an API provided by Twitch themselves. Remember, closest may not mean best at that particular time.
 
 No update would be complete without an update to the AMD AMF plugin. This update brings full compatibility with the latest 17.2.2 driver from AMD, as well as lots of bug fixes, performance enhancements, and updates for HEVC recording and the default presets. Full patch notes for AMF can always be found here: https://obsproject.com/forum/resources/amd-advanced-media-framework-encoder-plugin-for-obs-studio.427/updates
 
