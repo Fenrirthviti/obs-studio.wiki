@@ -43,7 +43,7 @@ The next new feature is something that I am personally quite fond of. A new them
 
 ![Rachni Theme](https://pub.rachni.com/img/obs64_2017-08-07_15-22-07.png)
 
-In addition to making OBS much more pleasant to look at, the theme itself is very well documented, and should be a great base for other users to start creating their own themes. It's really quite simple, and nearly all the objects you would want to change are listed in the theme itself, with comments. Check it out, and be sure to share on the forums anything you come up with.
+In addition to making OBS much more pleasant to look at, the theme itself is very well documented, and should be a great base for other users to start creating their own themes. It's really quite simple, and nearly all the objects you would want to change are listed in the theme itself, with comments. Check it out, and be sure to share on the forums anything you come up with. Currently, there are a few minor known issues with the addition of the Modular UI, but they will be addressed shortly.
 
 ***
 
