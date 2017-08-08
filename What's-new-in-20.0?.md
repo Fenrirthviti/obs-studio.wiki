@@ -102,11 +102,11 @@ So, what's going on here? It's pretty simple to set up. First, you'll want to ge
 
 ### FTL support
 
-Lastly, but certainly not least, Microsoft and the team at Mixer have been working hard to bring their FTL streaming protocol technology natively in to OBS. First introduced as part of Mixer (formerly known as Beam), FTL is a streaming protocol that allows for sub-second latency to your viewers. That means the experience is like you are sitting next to them and watching them play in real time. Very cool stuff! 
+Lastly, but certainly not least, Microsoft and the team at Mixer have been working hard to bring their FTL streaming protocol technology natively in to OBS. First introduced as part of Mixer (formerly known as Beam), FTL is a streaming protocol that allows for sub-second latency to your viewers. That means the experience is like you are sitting next to them and watching them play in real time. And now you can use FTL from the main OBS client, without needing a separate install for the FTL-enabled version. Very cool stuff! 
 
-And now you can use FTL from the main OBS client, without needing a separate install for the FTL-enabled version. Currently, the FTL protocol is only supported by the Mixer platform. To enable it, just select "Mixer.com - FTL" from the services list, and then set up your stream key as you would normally. OBS will take care of the rest.
+Currently, the FTL protocol is only supported by the Mixer platform. To enable it, just select "Mixer.com - FTL" from the services list, and then set up your stream key as you would normally. OBS will take care of the rest.
 
-You can check out the Mixer platform at [mixer.com](https://mixer.com).
+You can check out the Mixer platform itself at [mixer.com](https://mixer.com).
 
 ***
 
