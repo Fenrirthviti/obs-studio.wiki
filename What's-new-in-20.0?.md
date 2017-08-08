@@ -120,7 +120,7 @@ First up, the VLC source has a new option to allow you to select how much networ
 
 The Decklink/Blackmagic source gets another nice feature to follow up from the audio channel updates in version 19.0. This time, we finally have auto-detection of video formats! No more fiddling with the giant list of supported formats hoping to stumble on the correct options. I can personally attest that this new source feature works like a charm.
 
-Finally, and the most significant of the updates this patch, is the Image Slideshow source. There are a ton of new features here.
+Finally, and the most significant of the source updates this patch, is the Image Slideshow source. There are a ton of new features here.
 
 * Ability to hide the source or disable looping after all images are played
 * Options to select visibility behavior.
