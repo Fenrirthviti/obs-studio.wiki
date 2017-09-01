@@ -8,7 +8,7 @@ We will be focusing mainly on streaming, as a vast majority of OBS users will be
 
 It is important to understand that video encoding of any kind is a very resource intensive process, especially when attempting to do so in real-time for streaming. It has only been in recent years that your standard consumer-grade computers have reached the point where they can realistically provide the processing power to do live video encoding. Hardware encoders can help with this as they are dedicated to the task, so they can process quickly. As a trade-off the overall quality per bitrate is lower than the CPU-based x264 in nearly all cases. For streaming, where bitrate is usually a constraining factor, x264 is the current best option for quality. Keep all this in mind when you wonder why your 8 year old dual core Pentium CPU cannot encode 1080p 60fps without failing miserably. Even the most powerful consumer CPUs can still struggle with the load of encoding a high-resolution, high-fps stream.
 
-There are two primary components to the x264 encoder we'll be looking at. The presets, and bitrate.
+There are two primary components to the x264 encoder we'll be looking at; the presets and bitrate.
 
 ### Presets
 
