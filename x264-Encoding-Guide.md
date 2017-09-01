@@ -20,6 +20,21 @@ The basic idea is that, all things being equal (same bitrate, etc), less CPU usa
 
 The last thing to note is that any preset lower than medium will have _significant_ diminishing returns, and is not really worth the extra CPU cycles for streaming scenarios. Unless you are squinting at two identical streams side by side, you will not notice a difference. That said, if your CPU can handle it, there's no reason (outside your power bills) not to use them.
 
+Xaymar, from the OBS community, has put together some comparison examples for how this actually looks in practice.
+
+* x264, 1920x1080, 60fps, 2500kbps bitrate, High-detail low-motion scene:
+  * [Original vs Ultrafast](https://imgsli.com/MDc0Mg)
+  * [Original vs Veryfast](https://imgsli.com/MDc0Mw)
+  * [Original vs Fast](https://imgsli.com/MDc0NQ)
+  * [Original vs Medium](https://imgsli.com/MDc0NA)
+* x264, 1920x1080, 60fps, 2500kbps bitrate, high-motion scene:
+  * [Original vs Ultrafast](https://imgsli.com/MDc0Ng)
+  * [Original vs Veryfast](https://imgsli.com/MDc0OA)
+  * [Original vs Fast](https://imgsli.com/MDc0Nw)
+  * [Original vs Medium](https://imgsli.com/MDc0OQ)
+
+All these test are performed with exactly the same source video and bitrate, only the preset has changed.
+
 ### Bitrate
 
 The amount of energy the CPU spends compressing each frame isn't the only factor in video quality. Bitrate is also important, as it determines how much information you can put into each frame of video. If you are allowed to cram more data into each frame, you don't need lots of CPU spent on compression, so you can make each frame look better just by cranking up the bitrate. Remember how the Tom Scott video looked when he simulated lowering bitrate, with all other settings left the same? The same is true the other way. If you increase bitrate, you can make the video look better quality.
