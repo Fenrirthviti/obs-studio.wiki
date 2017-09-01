@@ -42,3 +42,12 @@ The amount of energy the CPU spends compressing each frame isn't the only factor
 Thus, you can get a good-looking video with relatively low CPU usage by using a low-CPU preset (like ultrafast) with a higher bitrate. Just note that the amount of bitrate you'll need for this can vary greatly depending on the resolution and FPS you are trying to stream at. A 1080p 60fps stream at only 4000 bitrate using the ultrafast preset is not going to look very good. For reference, the [YouTube encoding settings](https://support.google.com/youtube/answer/2853702?hl=en) list is a great place to start. They are assuming x264 encoder with the veryfast preset, and low to medium motion in your scene. For 1080p 60fps in a high-motion scenario (like an action or FPS game), you would likely need more than 12k of bitrate at veryfast for it to look smooth during playback.
 
 The end result of using a lower encoder preset and upping the bitrate will probably look a bit different then comparable bitrate at higher presets, but the goal is to get roughly the same quality by trading off CPU usage for bandwidth. I recommend trying both and see which one works for you in terms of quality, CPU usage, and what your connection and streaming service can handle.
+
+For comparison, here is the same scene encoded using x264 veryfast in both a low-motion high-detail scene, and a high-motion scene.
+
+* x264, 1920x1080, 60fps, veryfast preset, High-detail low-motion scene:
+  * [2500kbps vs 3500kbps](https://imgsli.com/MDc1NA)
+  * [3500kbps vs 6000kbps](https://imgsli.com/MDc1NQ)
+* x264, 1920x1080, 60fps, veryfast preset, high-motion scene:
+  * [2500kbps vs 3500kbps](https://imgsli.com/MDc1Ng)
+  * [3500kbps vs 6000kbps](https://imgsli.com/MDc1Nw)
