@@ -20,7 +20,7 @@ The basic idea is that, all things being equal (same bitrate, etc), less CPU usa
 
 The last thing to note is that any preset lower than medium will have _significant_ diminishing returns, and is not really worth the extra CPU cycles for streaming scenarios. Unless you are squinting at two identical streams side by side, you will not notice a difference. That said, if your CPU can handle it, there's no reason (outside your power bills) not to use them.
 
-Xaymar, from the OBS community, has put together some comparison examples for how this actually looks in practice.
+Here we have put together some comparison examples for how this actually looks in practice.
 
 * x264, 1920x1080, 60fps, 2500kbps bitrate, High-detail low-motion scene:
   * [Original vs Ultrafast](https://imgsli.com/MDc0Mg)
@@ -51,3 +51,11 @@ For comparison, here is the same scene encoded using x264 veryfast in both a low
 * x264, 1920x1080, 60fps, veryfast preset, high-motion scene:
   * [2500kbps vs 3500kbps](https://imgsli.com/MDc1Ng)
   * [3500kbps vs 6000kbps](https://imgsli.com/MDc1Nw)
+
+As before with the preset test, these tests were performed with the exact same source video and preset, only the bitrate has changed.
+
+---
+
+I hope that this has helped you gain a better understanding of both how video encoding works, and the impact of changing these settings in OBS. If you have any further questions, our [forums](https://obsproject.com/forum/) and [support chat](https://obsproject.com/chat/) are always open.
+
+Happy creating!
