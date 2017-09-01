@@ -56,6 +56,6 @@ As before with the preset test, these tests were performed with the exact same s
 
 ---
 
-I hope that this has helped you gain a better understanding of both how video encoding works, and the impact of changing these settings in OBS. If you have any further questions, our [forums](https://obsproject.com/forum/) and [support chat](https://obsproject.com/chat/) are always open.
+I hope that this has helped you gain a better understanding of both how video encoding works, the importance of bitrate, and the overall impact of changing these settings in OBS. As always, the road to finding the perfect settings for your stream is to test, test, and test again. If you have any further questions, our [forums](https://obsproject.com/forum/) and [support chat](https://obsproject.com/chat/) are always open.
 
 Happy creating!
