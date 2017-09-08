@@ -39,7 +39,7 @@
 # Settings UI
 
 * Hotkeys page
-  * This entire page is, frankly, a UX disaster. It's perfectly functional, but when you start adding scenes/source, this list gets very cluttered, very quickly. Suggestions I have here is collapsible accordions and sort all sources by their main scene, and open a sub-menu (properties?) for each objects relevant hotkeys. This would significantly cut down on the clutter. Also, having dedicate buttons for revert and clear are unnecessary, in my opinion. Escape can be used to revert, and Del can be used to clear. This is all standard application UX that users should be very familiar with. Dedicate buttons is just a waste of space.
+  * This entire page is, frankly, a UX disaster. It's perfectly functional, but when you start adding scenes/source, this list gets very cluttered, very quickly. Suggestions I have here is collapsible accordions and sort all sources by their main scene, and open a sub-menu (properties?) for each objects relevant hotkeys. This would significantly cut down on the clutter. Also, having dedicated buttons for revert and clear are unnecessary, in my opinion. Escape can be used to revert, and Del can be used to clear. This is all standard application UX that users should be very familiar with. Dedicated buttons is just a waste of space.
 
 # Properties UI
 
