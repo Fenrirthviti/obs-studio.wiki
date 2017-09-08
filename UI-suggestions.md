@@ -1,0 +1,54 @@
+# Main UI
+* Hotkey for swapping to last active scene
+  * While you can set hotkeys to swap between scenes, it's been requested fairly often for a quick way of swapping between two scenes. This can be worked around by using Studio mode and transition, but a dedicated hotkey for this could have many uses.
+
+* Better remux options
+  * Many users don't know the remux option exist, and what it's capable of. There should be an option in settings that allows you to automatically remux files after a recording is complete. Since we push people so hard to avoid mp4 (which doesn't really work), it would be great if the remux feature itself was a little cleaner from a UI perspective. Selectable output format instead of having to changing file name to a known supported extension would go a long way as well.
+
+* Filters needs to be easier to find
+  * The filters submenu is difficult to find. A dedicated button in the main UI, or a dedicated shortcut key, could be very useful here. I know space is at a premium, but filters are such an integral part of OBS that a large portion of the userbase doesn't even know exist. This makes me very sad.
+
+* Better grid alignment tools
+  * While there are some options for aligning sources, they are significantly lacking. A toggleable grid (with adjustable sizing) to overlay the preview, with snapping to that grid would be friggin' awesome.
+
+* Source Folders (accordion-style)
+  * Please.
+    * No, really. Please :(
+
+* Projector menu option
+  * This one is just a consistency thing. In studio mode, you can't even right click the main preview to project it, you have to right click the edit view, which is very confusing and backwards. I understand the menu option says (Preview), but this is still very confusing as that's not the object you're right-clicking on.
+
+* Ability to disable video capture device audio
+  * Why does my webcam have to show up in the mixer? This is just silly it's not an option to disable audio for a directshow device. Or, at the very least, if it's not technically possible, just lie to us and have "disabled" hide it from the mixer and mute it.
+
+* Settings missing from simple or advanced mode
+  * This comes up pretty often, and honestly stems from the fact you can't do multi-track audio in simple mode. I think we should either allow multi-track audio for recordings in simple mode. I don't see there being much fallout for this, it's pretty straightforward, just only enable when a supported format is selected.
+  * I'd also like to see a "Copy to Advanced" for the simple mode recording presets. They are a great base for users getting started, and being able to see what's actually going on is a great learning tool for users who want to take that extra step.
+
+* Audio Input/Output bounding box
+  * These sources draw a bounding box in the preview. Why?
+
+* Image source naming convention consistency
+  * The terms Visible and Active in the context of sources have very explicit definitions. Why does the checkbox for image source abandon this consistency and just say the ambiguous "unload when not showing"?
+
+# Studio Mode
+
+* Transitions in general are confusing and hard to understand. Moving these to their own sub-window where things can be conveyed easier I think is the right move here, with only the single drop down to chose active in the main UI itself.
+* Multi-view for Studio mode. Nuff' said.
+
+# Settings UI
+
+* Hotkeys page
+  * This entire page is, frankly, a UX disaster. It's perfectly functional, but when you start adding scenes/source, this list gets very cluttered, very quickly. Suggestions I have here is collapsible accordions and sort all sources by their main scene, and open a sub-menu (properties?) for each objects relevant hotkeys. This would significantly cut down on the clutter. Also, having dedicate buttons for revert and clear are unnecessary, in my opinion. Escape can be used to revert, and Del can be used to clear. This is all standard application UX that users should be very familiar with. Dedicate buttons is just a waste of space.
+
+# Properties UI
+
+* The properties window is kinda terrible. I'm pretty sure you already know about this one, and we've spoke about it before, but wanted to include this as I voice my support for scrapping the automatically generated properties template system in favor of a much cleaner method. I don't know Qt well enough to know what would be feasible here, but from a concept side I do have a few ideas I can go over.
+
+# Other
+
+* Show startup/shortcut flags
+  * Sometimes users will set a strange launch flag that causes OBS to behave oddly (such as --startstreaming). While it doesn't happen often, this information could be invaluable for troubleshooting.
+* Better plugin management for supporting modules. Browser Source, for example, has a bunch of supporting .dll files that OBS tries to load, leading to errors in the log file (while harmless) that confuse end users into thinking something is wrong. Maybe add a search path to the data directory instead for supporting libraries?
+* Better source error logging
+  * I could go on for days about this one, and I've opened a few mantis cases about it (specifically for DirectShow sources and Media sources). Sources should log errors better, and often times they fail silently which makes troubleshooting very difficult.
