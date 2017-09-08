@@ -31,6 +31,9 @@
 * Image source naming convention consistency
   * The terms Visible and Active in the context of sources have very explicit definitions. Why does the checkbox for image source abandon this consistency and just say the ambiguous "unload when not showing"?
 
+* Scroll wheel changes settings when mouse hovers over an option
+  * This is absolutely maddening. Any time you scroll through any options, if your mouse catches a setting that is changeable with a scroll wheel (value or slider, whatever), the scroll stops and the value starts changing even when it's not highlighted. This should be prevented from happening unless the object is first clicked on or selected in some other way.
+
 # Studio Mode
 
 * Transitions in general are confusing and hard to understand. Moving these to their own sub-window where things can be conveyed easier I think is the right move here, with only the single drop down to chose active in the main UI itself.
