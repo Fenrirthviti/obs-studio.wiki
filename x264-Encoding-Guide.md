@@ -10,7 +10,7 @@ The very first thing that is important to understand is that video encoding is a
 
 It has only been in recent years that your standard consumer-grade computers have reached the point where they can realistically provide the processing power to do live video encoding. Keep all this in mind when you wonder why your 8 year old dual core Pentium CPU cannot encode 1080p 60fps without failing miserably. Even the most powerful consumer CPUs can still struggle with the load of encoding a high-resolution, high-fps stream.
 
-There are two primary components to the x264 encoder we'll be looking at; the presets and bitrate. These two options have the biggest impact on both the quality of your stream, and the resources (i.e. CPU usage) required.
+There are two primary components to the x264 encoder we'll be looking at: [presets](#presets) and [bitrate](bitrate). These two options have the biggest impact on both the quality of your stream and the resources (i.e., CPU usage) required.
 
 ### Presets
 
