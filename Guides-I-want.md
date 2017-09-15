@@ -1,0 +1,8 @@
+Guides that I want to do, and current status:
+
+* GPU overload/encoding lag/FPS drops in OBS
+  * Status: Planning
+* x264 Encoding Primer
+  * Status: Final Draft, pending post
+* OBS crashes - What are they and what causes them
+  * Status: Planning
