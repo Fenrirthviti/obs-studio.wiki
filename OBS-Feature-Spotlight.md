@@ -1,6 +1,6 @@
 Greetings OBS content creators!
 
-I'm working on a few small projects to increase engagement from our side, the OBS to you, the community. One of the first things put together was my What's new in 20.0? blog post, which detailed the new features and functionality introduced in that update, as well as went over other fixes and enhancements that might not be easily noticed. 
+I'm working on a few small projects to increase engagement from our side, the OBS Team, to you, the community. One of the first things put together was my What's new in 20.0? blog post, which detailed the new features and functionality introduced in that update, as well as went over other fixes and enhancements that might not be easily noticed. 
 
 One of the things I want to do is put together a monthly Feature Spotlight blog post. This will be similar to the one I did for my What's new post, but slightly more centered on education and tutorials. Each post would focus on one or two lesser-known (or commonly misunderstood) features of OBS Studio, and go into detail on how to use them properly. It would include examples, short videos, step-by-step instructions, external resources, etc.
 
