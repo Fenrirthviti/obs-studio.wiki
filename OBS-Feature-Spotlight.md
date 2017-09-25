@@ -1,4 +1,4 @@
-Greetings OBS creators!
+Greetings OBS content creators!
 
 I'm working on a few small projects to increase engagement from our side, the OBS to you, the community. One of the first things put together was my What's new in 20.0? blog post, which detailed the new features and functionality introduced in that update, as well as went over other fixes and enhancements that might not be easily noticed. 
 
