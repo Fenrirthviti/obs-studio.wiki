@@ -6,7 +6,7 @@ One of the things I want to do is put together a monthly Feature Spotlight blog 
 
 I'd like to take the time to reach out to you - the wonderful OBS community - for suggestions on what you want to see, and if you think there is value in the OBS Community Team putting together resources like this. I would like to humbly ask a few questions:
 
-Did you find the What's New post helpful at all, and would you like to see more in the future?
-What existing OBS features would you like to see covered in a Feature Spotlight blog?
+* Did you find the What's New post helpful at all, and would you like to see more in the future?
+* What existing OBS features would you like to see covered in a Feature Spotlight blog?
 
 NOTE: This is for currently implemented features. This is not intended to be a suggestion post. You are more than welcome to provide suggestions for new features and functionality in the Feedback and Suggestions forum.
