@@ -7,4 +7,4 @@ Guides that I want to do, and current status:
 * OBS crashes - What are they and what causes them
   * Status: Planning
 * In-application OBS help text
-  * Status: [First Draft]()
+  * Status: [First Draft](https://github.com/Fenrirthviti/obs-studio/wiki/OBS-help-text)
