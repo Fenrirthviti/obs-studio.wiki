@@ -1,10 +1,15 @@
+This is intended to be a public place where help text labels can be added and modified. The ultimate goal here would be that first-time installs of OBS would start up in "Tutorial Help Text" mode, where nearly all the options/settings/buttons/whatever would have pop-up help text explaining what that option does and how to properly use it. Once a user is comfortable enough with OBS, they can simply disable this mode in Settings -> General.
+
+The below lists all the fields (incomplete right now, but working on it) that would be good to have a help text for. Feel free to add anything you think is missing, or add the help text descriptions to anything that does not currently have one.
+
 # Settings
 
 ## Stream
 
-* Stream Type
-* Server
-* Stream Key
+* Stream Type: Change between the pre-defined services list, or a custom streaming URL. Anything entered to Custom Streaming Service must support RTMP ingest.
+* Service: The streaming service you wish to use. If your service is not listed, try checking "Show all services" below.
+* Server: The selected streaming server for your service.
+* Stream Key: A private key that is provided by the streaming service you are using. This is usually found in your account dashboard, and can be something as simple as a few characters or a long string of letters and numbers. Make sure to never show this value on your stream!
 
 ## Output
 
