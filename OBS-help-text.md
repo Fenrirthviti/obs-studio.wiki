@@ -8,7 +8,7 @@ The below lists all the fields (incomplete right now, but working on it) that wo
 
 * Stream Type: Change between the pre-defined services list, or a custom streaming URL. Anything entered to Custom Streaming Service must support RTMP ingest.
 * Service: The streaming service you wish to use. If your service is not listed, try checking "Show all services" below.
-* Server: The selected streaming server for your service.
+* Server: The selected streaming server for your service, if multiple are available. Check with your service to determine how to choose the best one to use.
 * Stream Key: A private key that is provided by the streaming service you are using. This is usually found in your account dashboard, and can be something as simple as a few characters or a long string of letters and numbers. Make sure to never show this value on your stream!
 
 ## Output
