@@ -24,7 +24,7 @@ The last thing to note is that any preset lower than medium will have _significa
 
 Here we have put together some comparison examples for how this actually looks in practice.
 
-* x264, 1920x1080, 60fps, 2500kbps bitrate, High-detail low-motion scene:
+* x264, 1920x1080, 60fps, 2500kbps bitrate, high-detail low-motion scene:
   * [Original vs Ultrafast](https://imgsli.com/MDc0Mg)
   * [Original vs Veryfast](https://imgsli.com/MDc0Mw)
   * [Original vs Fast](https://imgsli.com/MDc0NQ)
@@ -47,7 +47,7 @@ The end result of using a lower encoder preset and upping the bitrate will proba
 
 For comparison, here is the same scene encoded using x264 veryfast in both a low-motion high-detail scene, and a high-motion scene.
 
-* x264, 1920x1080, 60fps, veryfast preset, High-detail low-motion scene:
+* x264, 1920x1080, 60fps, veryfast preset, high-detail low-motion scene:
   * [2500kbps vs 3500kbps](https://imgsli.com/MDc1NA)
   * [3500kbps vs 6000kbps](https://imgsli.com/MDc1NQ)
 * x264, 1920x1080, 60fps, veryfast preset, high-motion scene:
