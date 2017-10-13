@@ -41,7 +41,18 @@ All these test are performed with exactly the same source video and bitrate, onl
 
 The amount of energy the CPU spends compressing each frame isn't the only factor in video quality. Bitrate is also important, as it determines how much information you can put into each frame of video. If you are allowed to cram more data into each frame, you don't need lots of CPU spent on compression, so you can make each frame look better just by cranking up the bitrate. Remember how the Tom Scott video looked when he simulated lowering bitrate, with all other settings left the same? The same is true the other way. If you increase bitrate, you can make the video look better quality.
 
-Thus, you can get a good-looking video with relatively low CPU usage by using a low-CPU usage preset (like superfast) with a higher bitrate. Just note that the amount of bitrate you'll need for this can vary greatly depending on the resolution and FPS you are trying to stream at. A 1080p 60fps stream at only 4000kbps bitrate using the ultrafast preset is not going to look very good. For reference, the [YouTube encoding settings](https://support.google.com/youtube/answer/2853702) list is a great place to start. They are assuming x264 encoder with the veryfast preset, and low to medium motion in your scene. For 1080p 60fps in a high-motion scenario (like an action or FPS game), you would likely need more than 8,000kbps of bitrate at veryfast for it to look smooth during playback.
+Thus, you can get a good-looking video with relatively low CPU usage by using a low-CPU usage preset (like superfast) with a higher bitrate. Just note that the amount of bitrate you'll need for this can vary greatly depending on the resolution and FPS you are trying to stream at. A 1080p 60fps stream at only 4000kbps bitrate using the ultrafast preset is not going to look very good. For reference, the [YouTube encoding settings](https://support.google.com/youtube/answer/2853702) list is a great place to start. The list below differs slightly, and would be my personal recommendation as a starting point.
+
+| Resolution | Bitrate | FPS |
+| --- | --- | --- |
+| 853x480 | 800 - 1200 kbps | 30 |
+| 1024x576 | 1000 - 3000 kbps | 30 |
+| 1280x720 | 3000 -  5000 kbps | 30 |
+| 1920x1080 | 5000 - 8000 kbps | 30 |
+| 2560x1440 | 8000 - 12000 kbps | 30 |
+| 3840x2160 | 12000 - 20000 kbps | 30 |
+
+They are assuming x264 encoder with the veryfast preset, and low to medium motion in your scene. For 1080p 60fps in a high-motion scenario (like an action or FPS game), you would likely need more than 8,000kbps of bitrate at veryfast for it to look smooth during playback.
 
 The end result of using a lower encoder preset and upping the bitrate will probably look a bit different then comparable bitrate at higher presets, but the goal is to get roughly the same quality by trading off CPU usage for bandwidth. I recommend trying both and see which one works for you in terms of quality, CPU usage, and what your connection and streaming service can handle.
 
