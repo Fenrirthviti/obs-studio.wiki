@@ -44,7 +44,7 @@ The amount of energy the CPU spends compressing each frame isn't the only factor
 Thus, you can get a good-looking video with relatively low CPU usage by using a low-CPU usage preset (like superfast) with a higher bitrate. Just note that the amount of bitrate you'll need for this can vary greatly depending on the resolution and FPS you are trying to stream at. A 1080p 60fps stream at only 4000kbps bitrate using the ultrafast preset is not going to look very good. For reference, the [YouTube encoding settings](https://support.google.com/youtube/answer/2853702) list is a great place to start. The list below differs slightly, and would be my personal recommendation as a starting point.
 
 | Resolution | Bitrate | FPS |
-| --- | --- | --- |
+| :---: | :---: | :---: |
 | 853x480 | 800 - 1200 kbps | 30 |
 | 1024x576 | 1000 - 3000 kbps | 30 |
 | 1280x720 | 3000 -  5000 kbps | 30 |
