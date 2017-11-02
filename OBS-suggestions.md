@@ -1,4 +1,5 @@
 # Main UI
+
 * Hotkey for swapping to last active scene
   * While you can set hotkeys to swap between scenes, it's been requested fairly often for a quick way of swapping between two scenes. This can be worked around by using Studio mode and transition, but a dedicated hotkey for this could have many uses.
 
@@ -16,10 +17,10 @@
     * No, really. Please :(
 
 * Projector menu option
-  * This one is just a consistency thing. In studio mode, you can't even right click the main preview to project it, you have to right click the edit view, which is very confusing and backwards. I understand the menu option says (Preview), but this is still very confusing as that's not the object you're right-clicking on.
+  * This one is just a consistency thing. In studio mode, you can't even right click the main preview to project it, you have to right click the edit view, which is very confusing and backwards. I understand the menu option says (Preview), but this is still very confusing as that's not the object you're right-clicking on. Update 11/2: Potentially resolved by RytoEX's projector work.
 
 * Ability to disable video capture device audio
-  * Why does my webcam have to show up in the mixer? This is just silly it's not an option to disable audio for a directshow device. Or, at the very least, if it's not technically possible, just lie to us and have "disabled" hide it from the mixer and mute it.
+  * Why does my webcam have to show up in the mixer? This is just silly it's not an option to disable audio for a directshow device. Or, at the very least, if it's not technically possible, just lie to us and have "disabled" hide it from the mixer and mute it. Update 11/2: Potentially fixed by: https://github.com/jp9000/obs-studio/pull/1002 but should still be allowed to disable the audio in the device properties if possible.
 
 * Settings missing from simple or advanced mode
   * This comes up pretty often, and honestly stems from the fact you can't do multi-track audio in simple mode. I think we should either allow multi-track audio for recordings in simple mode. I don't see there being much fallout for this, it's pretty straightforward, just only enable when a supported format is selected.
