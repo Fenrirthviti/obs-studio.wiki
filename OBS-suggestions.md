@@ -1,3 +1,14 @@
+# General
+
+* Show startup/shortcut flags
+  * Sometimes users will set a strange launch flag that causes OBS to behave oddly (such as --startstreaming). While it doesn't happen often, this information could be invaluable for troubleshooting.
+* Better plugin management for supporting modules. Browser Source, for example, has a bunch of supporting .dll files that OBS tries to load, leading to errors in the log file (while harmless) that confuse end users into thinking something is wrong. Maybe add a search path to the data directory instead for supporting libraries?
+* Better source error logging
+  * I could go on for days about this one, and I've opened a few mantis cases about it (specifically for DirectShow sources and Media sources). Sources should log errors better, and often times they fail silently which makes troubleshooting very difficult.
+* The log file when OBS is attempted to launch twice, but closed ([example](https://gist.github.com/anonymous/81f019cfdcb6d1203d5934e0045c78f3)), contains no valuable information and should just be deleted. This causes issues with the Upload Current/Last Log menu options when providing support.
+* Simple UI mode. This could hide more of the advanced settings, and even include some kind of guided setup where it doesn't allow the user to attempt to stream/record before completing X steps (see: [quickstart guide](https://obsproject.com/wiki/OBS-Studio-Overview#quickstart))
+* Simply sanity checks for settings. Too often we see users trying to stream 1080p 60fps at 1500 bitrate. These kinds of simple sanity checks as a popup to new users could help a ton.
+
 # Main UI
 
 * Hotkey for swapping to last active scene
@@ -48,12 +59,3 @@
 # Properties UI
 
 * The properties window is kinda terrible. I'm pretty sure you already know about this one, and we've spoke about it before, but wanted to include this as I voice my support for scrapping the automatically generated properties template system in favor of a much cleaner method. I don't know Qt well enough to know what would be feasible here, but from a concept side I do have a few ideas I can go over.
-
-# Other
-
-* Show startup/shortcut flags
-  * Sometimes users will set a strange launch flag that causes OBS to behave oddly (such as --startstreaming). While it doesn't happen often, this information could be invaluable for troubleshooting.
-* Better plugin management for supporting modules. Browser Source, for example, has a bunch of supporting .dll files that OBS tries to load, leading to errors in the log file (while harmless) that confuse end users into thinking something is wrong. Maybe add a search path to the data directory instead for supporting libraries?
-* Better source error logging
-  * I could go on for days about this one, and I've opened a few mantis cases about it (specifically for DirectShow sources and Media sources). Sources should log errors better, and often times they fail silently which makes troubleshooting very difficult.
-* The log file when OBS is attempted to launch twice, but closed ([example](https://gist.github.com/anonymous/81f019cfdcb6d1203d5934e0045c78f3)), contains no valuable information and should just be deleted. This causes issues with the Upload Current/Last Log menu options when providing support.
