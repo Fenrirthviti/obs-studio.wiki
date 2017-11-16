@@ -18,6 +18,9 @@
 * Hotkeys being disabled when source is selected
   * I see this commonly. Users don't understand that their hotkeys are disabled when a source is selected in the sources list. This is kind of a bad situation in general. Reserved shortcuts in the application should not be allowed to be set as a hotkey. Many other applications already do this. At the very least, perhaps a notice that "Hotkey ignored! Please deselect your source to re-enable hotkeys" or something like that when someone presses a hotkey while they are temporarily disabled.
 
+* ASIO support
+  * Yes, I know, I know. But we get requests for this *all the friggin time*. ASIO devices are becoming much more common in the prosumer and entry-level "production" equipment that streamers are using. Support for these devices would be a huge win for features over stuff like Bebo and xSplit.
+
 # Main UI
 
 * Hotkey for swapping to last active scene
