@@ -15,6 +15,9 @@
 * Simply sanity checks for settings
   * Too often we see users trying to stream 1080p 60fps at 1500 bitrate. These kinds of simple sanity checks as a popup to new users could help a ton.
 
+* Hotkeys being disabled when source is selected
+  * I see this commonly. Users don't understand that their hotkeys are disabled when a source is selected in the sources list. This is kind of a bad situation in general. Reserved shortcuts in the application should not be allowed to be set as a hotkey. Many other applications already do this. At the very least, perhaps a notice that "Hotkey ignored! Please deselect your source to re-enable hotkeys" or something like that when someone presses a hotkey while they are temporarily disabled.
+
 # Main UI
 
 * Hotkey for swapping to last active scene
