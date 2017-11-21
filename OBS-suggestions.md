@@ -39,6 +39,9 @@
   * Please.
     * No, really. Please :(
 
+* Color-coded sources
+  * This goes alongside the source folders. Someone made an interesting suggestion to allow for color-coding of their sources to help with organization. This seems like a neat idea.
+
 * Projector menu option
   * This one is just a consistency thing. In studio mode, you can't even right click the main preview to project it, you have to right click the edit view, which is very confusing and backwards. I understand the menu option says (Preview), but this is still very confusing as that's not the object you're right-clicking on. Update 11/2: Potentially resolved by RytoEX's projector work.
 
