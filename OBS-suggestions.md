@@ -21,6 +21,9 @@
 * ASIO support
   * Yes, I know, I know. But we get requests for this *all the friggin time*. ASIO devices are becoming much more common in the prosumer and entry-level "production" equipment that streamers are using. Support for these devices would be a huge win for features over stuff like Bebo and xSplit.
 
+* Source stats
+  * xSplit provides per-source usage statistics to help identify which sources could be taking up too many resources. Something similar could be very useful in OBS.
+
 # Main UI
 
 * Hotkey for swapping to last active scene
