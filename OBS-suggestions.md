@@ -24,6 +24,9 @@
 * Source stats
   * xSplit provides per-source usage statistics to help identify which sources could be taking up too many resources. Something similar could be very useful in OBS.
 
+* Recording/live overlay
+  * This is requested all the time. We have a lot of users with only a single monitor, and there is poor indication that OBS is active in general. Some kind of overlay that can be drawn on top of a window/display (a simple icon, similar to how NVIDIA share does it) would be useful.
+
 # Main UI
 
 * Hotkey for swapping to last active scene
