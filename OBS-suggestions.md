@@ -72,6 +72,9 @@
 
 * Transition options for source show/hide
 
+* Preview undo
+  * Store the changes to scenes and allow undo of any edits/transform changes.
+
 # Studio Mode
 
 * Transitions in general are confusing and hard to understand. Moving these to their own sub-window where things can be conveyed easier I think is the right move here, with only the single drop down to chose active in the main UI itself.
