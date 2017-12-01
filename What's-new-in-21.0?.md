@@ -1,0 +1,9 @@
+- multiview
+- preview projector
+- per-scene transitions
+- docs
+- scripting
+- Rename audio sources in mixer
+- surround sound audio support
+- transition on double-click
+- portrait mode for studio
