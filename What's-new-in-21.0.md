@@ -7,3 +7,4 @@
 - surround sound audio support
 - transition on double-click
 - portrait mode for studio
+- memory capture bug fix - explain this so people stop using it
