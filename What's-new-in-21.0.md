@@ -5,6 +5,7 @@
 - scripting
 - Rename audio sources in mixer
 - surround sound audio support
+- sidechain/ducking
 - transition on double-click
 - portrait mode for studio
 - memory capture bug fix - explain this so people stop using it
