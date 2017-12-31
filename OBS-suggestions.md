@@ -27,6 +27,9 @@
 * Recording/live overlay
   * This is requested all the time. We have a lot of users with only a single monitor, and there is poor indication that OBS is active in general. Some kind of overlay that can be drawn on top of a window/display (a simple icon, similar to how NVIDIA share does it) would be useful.
 
+* Hotkeys to enable/disable filters
+  * We see this request fairly often, and it makes sense for folks who have been using VST filters for effects on their microphone or plenty of other similar use cases. Problem is that the hotkeys UI is such a hot mess this would just add clutter.
+
 # Main UI
 
 * Hotkey for swapping to last active scene
