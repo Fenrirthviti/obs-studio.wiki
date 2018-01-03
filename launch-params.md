@@ -1,32 +1,47 @@
-* **--help, -h**
+**--help, -h**
   * Get list of available commands.
-* **--startstreaming**
+
+**--startstreaming**
   * Automatically start streaming.
-* **--startrecording**
+
+**--startrecording**
   * Automatically start recording.
-* **--startreplaybuffer**
+
+**--startreplaybuffer**
   * Start replay buffer.
-* **--collection <string>**
+
+**--collection <string>**
   * Use specific scene collection.
-* **--profile <string>**
+
+**--profile <string>**
   * Use specific profile.
-* **--scene <string>**
+
+**--scene <string>**
   * Start with specific scene.
-* **--studio-mode**
+
+**--studio-mode**
   * Enable studio mode.
-* **--minimize-to-tray**
+
+**--minimize-to-tray**
   * Minimize to system tray.
-* **--portable, -p**
+
+**--portable, -p**
   * Use portable mode.
-* **--multi, -m**
+
+**--multi, -m**
   * Don't warn when launching multiple instances.
-* **--verbose**
+
+**--verbose**
   * Make log more verbose.
-* **--always-on-top**
+
+**--always-on-top**
   * Start in 'always on top' mode.
-* **--unfiltered_log**
+
+**--unfiltered_log**
   * Make log unfiltered.
-* **--allow-opengl**
+
+**--allow-opengl**
   * Allow OpenGL on Windows.
-* **--version, -V**
+
+**--version, -V**
   * Get current version.
