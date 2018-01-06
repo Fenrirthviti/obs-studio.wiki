@@ -38,9 +38,9 @@ The below lists all the fields (incomplete right now, but working on it) that wo
 ## Audio
 
 * Sample Rate
-* Channels
-* Desktop Audio Devices
-* Mix/Auxiliary Audio Device
+* Channels: Select the channel format best suited to your recording and your stream. This defaults to Stereo and will automatically down-mix any surround sources. If you pick a surround setting here, be sure your streaming service of choice supports it.
+* Desktop Audio Devices: Select your global desktop audio device sources. These will work across all scenes.
+* Mix/Auxiliary Audio Device: Select your global microphone and auxiliary device sources. These will work across all scenes.
 * Enable Push-to-mute
 * Enable Push-to-talk
 
