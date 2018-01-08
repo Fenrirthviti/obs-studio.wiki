@@ -2,6 +2,7 @@
 - preview projector
 - per-scene transitions
 - docs
+- new volume meters
 - scripting
 - Rename audio sources in mixer
 - surround sound audio support
