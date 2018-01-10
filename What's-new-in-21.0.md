@@ -38,6 +38,8 @@ Additionally, OBS now supports full surround sound audio! You can record in up t
 
 TODO: Gif of settings switch and 2 channels transforming into 5.1 (remember, requires restart)
 
+---
+
 And what better way to monitor your audio levels than with our brand new audio meters! These new meters are much easier to read, as they conform to industry-standard conventions for peak program meters.
 
 We’ve written a detailed guide on how to read these meters and how to use them to make your audio sound perfect. Check it out here: https://obsproject.com/wiki/Understanding-the-Mixer
