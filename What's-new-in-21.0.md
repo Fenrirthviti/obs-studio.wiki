@@ -8,11 +8,11 @@
 
 OBS Studio version 21.0 has landed! A major release is always accompanied by new features, updates, bug fixes, and more. The full patch notes can be found [here](https://github.com/jp9000/obs-studio/releases/tag/21.0.0). Let's talk about the good stuff, the great stuff, and the shiny stuff.
 
-### Scripting
+## Scripting
 
 The first, and biggest, update this patch is the introduction of both back and front-end scripting. This brings the powerful and widely used Lua and Python 3 libraries to OBS Studio. With these, you can create scripts to control nearly every aspect of OBS Studio, and even create your own sources using Lua. Lua scripts are loaded automatically at launch, a Python scripts can be loaded from the tools menu.
 
-### Studio Mode updates and Multiview
+## Studio Mode updates and Multiview
 
 Up next is something that should excite those looking to push OBS even further with their productions. Mutiview!
 
@@ -28,7 +28,7 @@ To round off the improvements for Studio Mode, you can now switch the layout to 
 
 TODO: Gif of settings switch and action
 
-### Audio Enhancements
+## Audio Enhancements
 
 There’s also a host of improvements to audio, starting with support for sidechain compression! This will let you accomplish audio features such as ducking, which can reduce other audio sources while someone is talking on your stream. You can find these new features in the compressor filter.
 
