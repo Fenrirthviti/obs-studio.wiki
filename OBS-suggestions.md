@@ -1,7 +1,7 @@
 # General
 
 * Show startup/shortcut flags
-  * Sometimes users will set a strange launch flag that causes OBS to behave oddly (such as --startstreaming). While it doesn't happen often, this information could be invaluable for troubleshooting.
+  * Sometimes users will set a strange launch flag that causes OBS to behave oddly (such as --startstreaming). While it doesn't happen often, this information could be invaluable for troubleshooting. (Potentially fixed by: https://github.com/jp9000/obs-studio/pull/1151)
 
 * Better plugin management for supporting modules
   * Browser Source, for example, has a bunch of supporting .dll files that OBS tries to load, leading to errors in the log file (while harmless) that confuse end users into thinking something is wrong. Maybe add a search path to the data directory instead for supporting libraries?
@@ -28,7 +28,7 @@
   * This is requested all the time. We have a lot of users with only a single monitor, and there is poor indication that OBS is active in general. Some kind of overlay that can be drawn on top of a window/display (a simple icon, similar to how NVIDIA share does it) would be useful.
 
 * Hotkeys to enable/disable filters
-  * We see this request fairly often, and it makes sense for folks who have been using VST filters for effects on their microphone or plenty of other similar use cases. Problem is that the hotkeys UI is such a hot mess this would just add clutter.
+  * We see this request fairly often, and it makes sense for folks who have been using VST filters for effects on their microphone or plenty of other similar use cases. Problem is that the hotkeys UI is such a hot mess this would just add clutter. (Potentially fixed by: https://github.com/jp9000/obs-studio/pull/1133)
 
 # Main UI
 
@@ -50,12 +50,6 @@
 
 * Color-coded sources
   * This goes alongside the source folders. Someone made an interesting suggestion to allow for color-coding of their sources to help with organization. This seems like a neat idea.
-
-* Projector menu option
-  * This one is just a consistency thing. In studio mode, you can't even right click the main preview to project it, you have to right click the edit view, which is very confusing and backwards. I understand the menu option says (Preview), but this is still very confusing as that's not the object you're right-clicking on. Update 11/2: Potentially resolved by RytoEX's projector work.
-
-* Ability to disable video capture device audio
-  * Why does my webcam have to show up in the mixer? This is just silly it's not an option to disable audio for a directshow device. Or, at the very least, if it's not technically possible, just lie to us and have "disabled" hide it from the mixer and mute it. Update 11/2: Potentially fixed by: https://github.com/jp9000/obs-studio/pull/1002 but should still be allowed to disable the audio in the device properties if possible.
 
 * Settings missing from simple or advanced mode
   * This comes up pretty often, and honestly stems from the fact you can't do multi-track audio in simple mode. I think we should either allow multi-track audio for recordings in simple mode. I don't see there being much fallout for this, it's pretty straightforward, just only enable when a supported format is selected.
@@ -82,8 +76,6 @@
 
 * Transitions in general are confusing and hard to understand. Moving these to their own sub-window where things can be conveyed easier I think is the right move here, with only the single drop down to chose active in the main UI itself.
 
-* Multi-view for Studio mode. Nuff' said.
-
 # Settings UI
 
 * Hotkeys page
@@ -93,3 +85,13 @@
 
 * The properties window
   * I'm pretty sure you already know about this one, and we've spoke about it before, but wanted to include this as I voice my support for scrapping the automatically generated properties template system in favor of a much cleaner method. I don't know Qt well enough to know what would be feasible here, but from a concept side I do have a few ideas I can go over.
+
+# Resolved suggestions
+
+* Projector menu option
+  * This one is just a consistency thing. In studio mode, you can't even right click the main preview to project it, you have to right click the edit view, which is very confusing and backwards. I understand the menu option says (Preview), but this is still very confusing as that's not the object you're right-clicking on. Update 11/2: Potentially resolved by RytoEX's projector work.
+
+* Ability to disable video capture device audio
+  * Why does my webcam have to show up in the mixer? This is just silly it's not an option to disable audio for a directshow device. Or, at the very least, if it's not technically possible, just lie to us and have "disabled" hide it from the mixer and mute it. Update 11/2: Potentially fixed by: https://github.com/jp9000/obs-studio/pull/1002 but should still be allowed to disable the audio in the device properties if possible.
+
+* Multi-view for Studio mode. Nuff' said.
