@@ -14,11 +14,11 @@ The first, and biggest, update this patch is the introduction of both back and f
 
 ## Studio Mode updates and Multiview
 
-Up next is something that should excite those looking to push OBS even further with their productions. Mutiview!
+Up next is something that should excite those looking to push OBS even further with their productions. Multiview!
 
 ![multiview](https://pub.rachni.com/img/multiview.gif)
 
-To choose which scenes show up in the Multiview, simply right-click and change the "Show in Multiview" option as desired. This new feature is best paired with Studio Mode, which lets you click on the previews in the multiview to queue them into the preview pane, or double-click to transition them to the live view immediately. You can now also double-click a Scene in the Scene list itself to transition, if enabled in the General settings section.
+To choose which scenes show up in the Multiview, simply right-click and change the "Show in Multiview" option as desired in the Sources list. This new feature is best paired with Studio Mode, which lets you click on the previews shown in the Multiview to queue them into the Preview pane, or double-click to transition them to the live "Program" view immediately. You can now also double-click a Scene in the Scene list itself to transition, if enabled in the General settings section.
  
 Speaking of transitions, it’s now possible to set individual transitions for each scene. No more awkward switching of transition presets before moving from scene to scene -- give each of your scenes its own personality!
 
