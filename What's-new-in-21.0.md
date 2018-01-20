@@ -18,7 +18,7 @@ Up next is something that should excite those looking to push OBS even further w
 
 ![multiview](https://pub.rachni.com/img/multiview.gif)
 
-To choose which scenes show up in the Multiview, simply right-click and change the "Show in Multiview" option as desired in the Sources list. This new feature is best paired with Studio Mode, which lets you click on the previews shown in the Multiview to queue them into the Preview pane, or double-click to transition them to the live "Program" view immediately. You can now also double-click a Scene in the Scene list itself to transition, if enabled in the General settings section.
+To choose which scenes show up in the Multiview, simply right-click and change the "Show in Multiview" option as desired in the Sources list. This new feature is best paired with Studio Mode, which lets you click on the previews shown in the Multiview to queue them into the Preview pane, or double-click to transition them to the live "Program" view immediately. You can now also double-click a Scene in the Scene list itself to transition, if enabled in the "Multiview" section of the General settings screen.
  
 Speaking of transitions, it’s now possible to set individual transitions for each scene. No more awkward switching of transition presets before moving from scene to scene -- give each of your scenes its own personality! You can find this by right clicking a scene and selecting "Transition Override". Keep in mind that the list is only populated by the transitions you've configured yourself. You can always click the + in Scene Transitions to add more, including Stingers and Luma Wipe.
 
@@ -32,13 +32,13 @@ TODO: Gif of settings switch and action
 
 ### Sidechain Compression
 
-There’s also a host of improvements to audio, starting with support for sidechain compression! This will let you accomplish audio features such as ducking, which can reduce other audio sources while someone is talking on your stream. You can find these new features in the compressor filter.
+There’s also a host of improvements to audio, starting with support for sidechain compression! This will let you accomplish audio features such as ducking, which can reduce other audio sources while someone is talking. You can find these new features in the Compressor filter.
 
 TODO: Gif version of adding (Filters -> + Compressor) and configuring
 
 ### Surround Support
 
-Additionally, OBS now supports full surround sound audio. You can record in up to 7.1 audio, and if your streaming service supports it, stream in surround as well! Currently, we have confirmed that Twitch, Mixer (RTMP only), and Smashcast fully supports up to 7.1 surround ingest and playback. Facebook 360 live can also support up to 4 channels (4.0). YouTube and normal Facebook streaming will support surround ingest, but downmix the output to stereo only.
+Additionally, OBS now supports full surround sound audio. You can record in up to 7.1 audio, and if your streaming service supports it, stream in surround as well! So far we have confirmed that Twitch, Mixer (RTMP only), and Smashcast fully support up to 7.1 surround ingest and playback. Facebook 360 live can also support up to 4 channels (4.0). YouTube and normal Facebook streaming will support surround ingest, but downmix the output to stereo only.
 
 TODO: Gif of settings switch and 2 channels transforming into 5.1 (remember, requires restart)
 
