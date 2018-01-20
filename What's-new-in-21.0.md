@@ -20,7 +20,7 @@ Up next is something that should excite those looking to push OBS even further w
 
 To choose which scenes show up in the Multiview, simply right-click and change the "Show in Multiview" option as desired in the Sources list. This new feature is best paired with Studio Mode, which lets you click on the previews shown in the Multiview to queue them into the Preview pane, or double-click to transition them to the live "Program" view immediately. You can now also double-click a Scene in the Scene list itself to transition, if enabled in the General settings section.
  
-Speaking of transitions, it’s now possible to set individual transitions for each scene. No more awkward switching of transition presets before moving from scene to scene -- give each of your scenes its own personality!
+Speaking of transitions, it’s now possible to set individual transitions for each scene. No more awkward switching of transition presets before moving from scene to scene -- give each of your scenes its own personality! You can find this by right clicking a scene and selecting "Transition Override". Keep in mind that the list is only populated by the transitions you've configured yourself. You can always click the + in Scene Transitions to add more, including Stingers and Luma Wipe.
 
 TODO: Gif of transition override (show off Luma wipe here)
  
