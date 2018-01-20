@@ -44,13 +44,13 @@ TODO: Gif of settings switch and 2 channels transforming into 5.1 (remember, req
 
 ### Audio Meter Update
 
-And what better way to monitor your audio levels than with our brand new audio meters! These new meters are much easier to read, as they conform to industry-standard conventions for peak program meters.
+And what better way to monitor your audio levels than with our brand new audio meters! These new meters are much easier to read, as they conform to industry-standard conventions for peak program meters. They're even capable of displaying each channel separately, which will make troubleshooting certain audio troubles a breeze.
 
 We’ve written a detailed guide on how to read these meters and how to use them to make your audio sound perfect. Check it out here: https://obsproject.com/wiki/Understanding-the-Mixer
 
-### Rename Audio Sources
+### Rename or Hide Audio Sources
 
-In addition to the new audio meters, you can now rename your audio sources. No longer do you have to wonder what “Mic/Aux 3” refers to!
+In addition to the new audio meters, you can now rename your audio sources. No longer do you have to wonder what “Mic/Aux 3” refers to! If you have a source that's adding an audio device you don't want or need, simply mute it and right click to hide it from the Mixer. You can always Unhide All if you accidentally hide the wrong one.
 
 A change that many new users will enjoy is that the Dark theme is now enabled by default on fresh installs. As always, you can change your theme under General settings if you prefer a different style.
 
