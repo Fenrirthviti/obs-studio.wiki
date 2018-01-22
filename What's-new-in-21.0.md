@@ -48,9 +48,9 @@ And what better way to monitor your audio levels than with our brand new audio m
 
 We’ve written a detailed guide on how to read these meters and how to use them to make your audio sound perfect. Check it out here: https://obsproject.com/wiki/Understanding-the-Mixer
 
-### Rename or Hide Audio Sources
+### Rename Audio Sources
 
-In addition to the new audio meters, you can now rename your audio sources. No longer do you have to wonder what “Mic/Aux 3” refers to! If you have a source that's adding an audio device you don't want or need, simply mute it and right click to hide it from the Mixer. You can always Unhide All if you accidentally hide the wrong one.
+In addition to the new audio meters, you can now rename your audio sources. No longer do you have to wonder what “Mic/Aux 3” refers to!
 
 A change that many new users will enjoy is that the Dark theme is now enabled by default on fresh installs. As always, you can change your theme under General settings if you prefer a different style.
 
