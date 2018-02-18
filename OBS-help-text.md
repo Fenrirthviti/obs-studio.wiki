@@ -41,15 +41,15 @@ The below lists all the fields (incomplete right now, but working on it) that wo
 * Channels: Select the channel format best suited to your recording and your stream. This defaults to Stereo and will automatically down-mix any surround sources. If you pick a surround setting here, be sure your streaming service of choice supports it.
 * Desktop Audio Devices: Select your global desktop audio device sources. These will work across all scenes.
 * Mix/Auxiliary Audio Device: Select your global microphone and auxiliary device sources. These will work across all scenes.
-* Enable Push-to-mute
-* Enable Push-to-talk
+* Enable Push-to-mute: The opposite of push-to-talk, this mode keeps the audio source playing ("open") unless your hotkey is pressed. Be sure to set key on the Hotkeys page.
+* Enable Push-to-talk: The opposite of push-to-mute. This audio source will remain muted unless the hotkey is pressed. Be sure to set key on the Hotkeys page, otherwise this audio will never be recorded or streamed.
 
 ## Video
 
-* Base (Canvas) Resolution
-* Output (Scaled) Resolution
-* Downscale Filter
-* Common FPS Values
+* Base (Canvas) Resolution: Similar to image editing software, your canvas is the primary screen where everything that will be recorded/streamed is displayed, allowing you to position and scale Sources as you see fit. This should either be the resolution of your primary display, or 1920x1080.
+* Output (Scaled) Resolution: The end resolution of the recording or live stream. This does not affect the canvas size.
+* Downscale Filter: If your output is smaller than the base canvas, this changes _how_ it's downscaled. This can vary depending on the type of content you are producing.
+* Common FPS Values: The frame rate of your recording or stream. For recordings, this is best suited to your monitor's refresh rate (commonly 60). If you're streaming, it's usually better to keep this at 30.
 
 ## Hotkeys (oh god like all of these)
 
