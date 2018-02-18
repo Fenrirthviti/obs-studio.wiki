@@ -2,6 +2,99 @@ This is intended to be a public place where help text labels can be added and mo
 
 The below lists all the fields (incomplete right now, but working on it) that would be good to have a help text for. Feel free to add anything you think is missing, or add the help text descriptions to anything that does not currently have one.
 
+# Main Window
+
+## Top Menu
+
+* File
+  * Show Recordings
+  * Remux Recordings
+  * Settings
+  * Show Settings Folder
+  * Show Profile Folder
+  * Always On Top
+  * Exit
+* Edit
+  * Copy
+  * Paste (Reference)
+  * Paste (Duplicate)
+  * Copy Filters
+  * Paste Filters
+  * Transform
+  * Order
+  * Preview Scaling
+  * Lock Preview
+  * Advanced Audio Properties
+* View
+  * Fullscreen Interface
+  * Docks
+  * Toolbars
+  * Status Bar
+  * Stats
+  * Multiview (Fullscreen)
+  * Multiview (Windowed)
+* Profile
+  * New
+  * Duplicate
+  * Rename
+  * Remove
+  * Import
+  * Export
+* Scene Collection
+  * New
+  * Duplicate
+  * Rename
+  * Remove
+  * Import
+  * Export
+* Tools
+  * Auto-Configuration Wizard (Beta)
+  * Captions (Experimental)
+  * Automatic Scene Switcher
+  * Output Timer
+  * Scripts
+* Help
+  * Help Portal
+  * Visit Website
+  * Log Files
+  * Check for Updates
+
+## Main Docks
+
+* Scenes
+  * Add
+  * Remove
+  * Move Up
+  * Move Down
+* Sources
+  * Add
+  * Remove
+  * Properties
+  * Move Up
+  * Move Down
+* Mixer
+  * Volume Meter
+  * Fader
+  * Mute Button
+* Scene Transitions
+  * Add
+  * Remove
+  * Properties
+  * Duration
+* Controls
+  * Start Streaming
+  * Start Recording
+  * Replay Buffer
+  * Studio Mode
+  * Settings
+  * Exit
+
+## Status Bar
+* Encoding overloaded
+* LIVE Timer
+* REC Timer
+* Dropped Frames
+
 # Settings
 
 ## Stream
