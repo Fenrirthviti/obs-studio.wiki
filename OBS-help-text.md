@@ -95,6 +95,32 @@ The below lists all the fields (incomplete right now, but working on it) that wo
 * REC Timer
 * Dropped Frames
 
+# Sources
+
+This will be used for 'descriptions' of the sources in a new Add window
+
+* Audio Input Capture
+  * Aliases: Microphone, Virtual Audio Cable
+* Audio Output Capture
+  * Aliases: ?
+* BrowserSource
+  * Aliases: Alerts
+* Color Source: Insert a coloured shape into your scene
+* Display Capture
+  * Aliases: Monitor Capture
+* Game Capture
+* Image
+* Image Slide Show
+* Media Source
+  * Aliases: Video File Source
+* NDI Source
+* Scene
+* Text (GDI+)
+* VLC Video Source
+* Video Capture Device
+  * Aliases: Webcam, Capture Card
+* Window Capture
+
 # Settings
 
 ## Stream
