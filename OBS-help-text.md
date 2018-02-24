@@ -168,6 +168,9 @@ This will be used for 'descriptions' of the sources in a new Add window
 * Base (Canvas) Resolution: Similar to image editing software, your canvas is the primary screen where everything that will be recorded/streamed is displayed, allowing you to position and scale Sources as you see fit. This should either be the resolution of your primary display, or 1920x1080.
 * Output (Scaled) Resolution: The end resolution of the recording or live stream. This does not affect the canvas size.
 * Downscale Filter: If your output is smaller than the base canvas, this changes _how_ it's downscaled. This can vary depending on the type of content you are producing.
+  * Bilinear (Fastest, but blurry if scaled)
+  * Bicubic (Sharpened scaling, 16 samples)
+  * Lanczos (Sharpened scaling, 32 samples)
 * Common FPS Values: The frame rate of your recording or stream. For recordings, this is best suited to your monitor's refresh rate (commonly 60). If you're streaming, it's usually better to keep this at 30.
 
 ## Hotkeys (oh god like all of these)
