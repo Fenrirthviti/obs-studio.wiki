@@ -95,6 +95,24 @@ The below lists all the fields (incomplete right now, but working on it) that wo
 * REC Timer
 * Dropped Frames
 
+# View -> Stats
+
+## Top half
+* CPU Usage
+* HDD space available
+* Memory Usage
+* FPS
+* Average time to render frame
+* Frames missed due to rendering lag
+* Skipped frames due to encoding lag
+
+## Bottom half
+* Output
+* Status
+* Dropped Frames (Network)
+* Total Data Output
+* Bitrate
+
 # Sources
 
 This will be used for 'descriptions' of the sources in a new Add window
