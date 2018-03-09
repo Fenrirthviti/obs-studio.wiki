@@ -243,6 +243,6 @@ I'm on the fence about these. On the one hand, users shouldn't be touching these
   * Maximum Retries
 * Network
   * Bind to IP
-  * Enable new networking code: Use an event based API for streaming rather than non-blocking sockets. Reportedly helps with frame drops and disconnections.
+  * Enable new networking code: Use an event based API for streaming rather than non-blocking sockets. Reportedly helps with frame drops and disconnections. (Also known as the New Socket Loop)
   * Low latency mode: Extending on the event based API, attempts to lower ping for other applications, like games, when streaming.
 
