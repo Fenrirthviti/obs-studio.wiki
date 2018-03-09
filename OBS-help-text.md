@@ -236,13 +236,13 @@ I'm on the fence about these. On the one hand, users shouldn't be touching these
   * Replay Buffer Filename Prefix
   * Suffix
 * Stream Delay
-  * Duration
+  * Duration: Restarting the stream is required for changes to take effect.
   * Preserve cutoff point (increase delay) when reconnecting
 * Automatically Reconnect
   * Retry Delay
   * Maximum Retries
 * Network
   * Bind to IP
-  * Enable new networking code
-  * Low latency mode
+  * Enable new networking code: Use an event based API for streaming rather than non-blocking sockets. Reportedly helps with frame drops and disconnections.
+  * Low latency mode: Extending on the event based API, attempts to lower ping for other applications, like games, when streaming.
 
