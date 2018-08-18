@@ -189,7 +189,7 @@ This will be used for 'descriptions' of the sources in a new Add window
   * Bilinear (Fastest, but blurry if scaled)
   * Bicubic (Sharpened scaling, 16 samples)
   * Lanczos (Sharpened scaling, 32 samples)
-* Common FPS Values: The frame rate of your recording or stream. For recordings, this is best suited to your monitor's refresh rate (commonly 60). If you're streaming, it's usually better to keep this at 30.
+* Common FPS Values: The frame rate of your recording or stream. For recordings, this is best suited to your monitor's refresh rate (commonly 60). If you're streaming, it's usually better to keep this at 30. For non-standard framerates, which aren't recommended, use the dropdown on the left first.
 
 ## Hotkeys (oh god like all of these)
 
@@ -222,12 +222,12 @@ This will be used for 'descriptions' of the sources in a new Add window
 I'm on the fence about these. On the one hand, users shouldn't be touching these. On the other hand, if we did better explaining what these options do, and warn users that changing them is a bad thing, we could cut down on the number of reported issues due to them doing stupid things here.
 
 * General
-  * Process Priority
+  * Process Priority: Select a CPU priority level for the base OBS process. Raising this setting can positively affect OBS performance, but may lower performance of other CPU-hungry applications (such as games).
 * Video
-  * Renderer
-  * Color Format
-  * YUV Color Space
-  * YUV Color Range
+  * Renderer: Recommended default is 'Direct3D 11' on Windows. This can dramatically affect how the canvas is rendered.
+  * Color Format: Recommended default is 'NV12'. This affects how colors are rendered in the preview and in outputs.
+  * YUV Color Space: Recommended default is '601'. This affects how colors are rendered in the preview and in outputs.
+  * YUV Color Range: Recommended default is 'Partial'. This affects how colors are rendered in the preview and in outputs.
 * Audio
   * Audio Monitoring Device (why is this even in advanced? why does this not live on the Audio page?)
 * Recording
@@ -242,7 +242,7 @@ I'm on the fence about these. On the one hand, users shouldn't be touching these
   * Retry Delay
   * Maximum Retries
 * Network
-  * Bind to IP
+  * Bind to IP: Select a specific network adapter to send streaming outputs. Useful if you have multiple internet connections or if OBS has trouble connecting.
   * Enable new networking code: Use an event based API for streaming rather than non-blocking sockets. Reportedly helps with frame drops and disconnections. (Also known as the New Socket Loop)
   * Low latency mode: Extending on the event based API, attempts to lower ping for other applications, like games, when streaming.
 
