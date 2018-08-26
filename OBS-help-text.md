@@ -103,8 +103,8 @@ The below lists all the fields (incomplete right now, but working on it) that wo
 * Memory Usage
 * FPS
 * Average time to render frame
-* Frames missed due to rendering lag
-* Skipped frames due to encoding lag
+* Frames missed due to rendering lag: This is caused by your graphics card. Either it's not powerful enough for what you're trying to do, or another application is using all your resources. In most cases, this is caused by a game where the settings are too high, or the frame `rate isn't locked to 60fps.
+* Skipped frames due to encoding lag: If you're using x264, this is caused by your CPU. You can try raising the OBS CPU Priority in Settings - Advanced, close other applications, use a faster encoding preset, or - if available - use a hardware encoder.
 
 ## Bottom half
 * Output
