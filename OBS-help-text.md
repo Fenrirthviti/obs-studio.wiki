@@ -176,9 +176,11 @@ This will be used for 'descriptions' of the sources in a new Add window
 
 * Sample Rate
 * Channels: Select the channel format best suited to your recording and your stream. This defaults to Stereo and will automatically down-mix any surround sources. If you pick a surround setting here, be sure your streaming service of choice supports it.
-* Desktop Audio Devices: Select your global desktop audio device sources. These will work across all scenes.
-* Mix/Auxiliary Audio Device: Select your global microphone and auxiliary device sources. These will work across all scenes.
+* Desktop Audio Devices: Select your global desktop audio device sources. These will work across all scenes, and cannot be controlled on a per-scene basis.
+* Mix/Auxiliary Audio Devices: Select your global microphone and auxiliary device sources. These will work across all scenes, and cannot be controlled on a per-scene basis.
 * Enable Push-to-mute: The opposite of push-to-talk, this mode keeps the audio source playing ("open") unless your hotkey is pressed. Be sure to set key on the Hotkeys page.
+* Audio Meter Decay Rate
+* Peak Meter Type
 * Enable Push-to-talk: The opposite of push-to-mute. This audio source will remain muted unless the hotkey is pressed. Be sure to set key on the Hotkeys page, otherwise this audio will never be recorded or streamed.
 
 ## Video
@@ -230,11 +232,12 @@ I'm on the fence about these. On the one hand, users shouldn't be touching these
   * YUV Color Range: Recommended default is 'Partial'. This affects how colors are rendered in the preview and in outputs.
 * Audio
   * Audio Monitoring Device (why is this even in advanced? why does this not live on the Audio page?)
+  * Disable Windows audio ducking: Windows automatically turns your speakers/headphones down when it detects your mic in use, to avoid echo. This turns that feature off.
 * Recording
   * Filename Formatting (again, why is this even in advanced, this is basic functionality that users should have access to)
   * Overwrite if file exists
   * Replay Buffer Filename Prefix
-  * Suffix
+  * Replay Buffer Filename Suffix
 * Stream Delay
   * Duration: Restarting the stream is required for changes to take effect.
   * Preserve cutoff point (increase delay) when reconnecting
@@ -245,4 +248,7 @@ I'm on the fence about these. On the one hand, users shouldn't be touching these
   * Bind to IP: Select a specific network adapter to send streaming outputs. Useful if you have multiple internet connections or if OBS has trouble connecting.
   * Enable new networking code: Use an event based API for streaming rather than non-blocking sockets. Reportedly helps with frame drops and disconnections. (Also known as the New Socket Loop)
   * Low latency mode: Extending on the event based API, attempts to lower ping for other applications, like games, when streaming.
-
+* Sources
+  * Enable Browser Source Hardware Acceleration
+* Hotkeys
+  * Disable hotkeys when main window is in focus
