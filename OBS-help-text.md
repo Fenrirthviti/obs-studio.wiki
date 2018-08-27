@@ -56,7 +56,9 @@ The below lists all the fields (incomplete right now, but working on it) that wo
 * Help
   * Help Portal
   * Visit Website
+  * Join Discord Server
   * Log Files
+  * Crash Reports
   * Check for Updates
 
 ## Main Docks
