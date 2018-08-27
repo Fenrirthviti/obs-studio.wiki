@@ -121,8 +121,8 @@ This will be used for 'descriptions' of the sources in a new Add window
   * Aliases: Microphone, Virtual Audio Cable
 * Audio Output Capture
   * Aliases: ?
-* BrowserSource
-  * Aliases: Alerts
+* Browser
+  * Aliases: Alerts, Webpage, Web Overlay
 * Color Source: Insert a coloured shape into your scene
 * Display Capture
   * Aliases: Monitor Capture
@@ -160,7 +160,7 @@ This will be used for 'descriptions' of the sources in a new Add window
       * Enforce streaming service bitrate limits
       * Encoder Preset
     * Recording
-      * Recording Path
+      * Recording Path: The folder where your recordings will be stored. This includes the Replay Buffer
       * Recording Quality
       * Recording Format
       * Encoder
