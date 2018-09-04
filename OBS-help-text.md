@@ -247,9 +247,9 @@ I'm on the fence about these. On the one hand, users shouldn't be touching these
   * Retry Delay
   * Maximum Retries
 * Network
-  * Bind to IP: Select a specific network adapter to send streaming outputs. Useful if you have multiple internet connections or if OBS has trouble connecting.
+  * Bind to IP: Select a specific network adapter to use when connecting to streaming servers. Only useful if you have multiple internet connections / IP addresses.
   * Enable new networking code: Use an event based API for streaming rather than non-blocking sockets. Reportedly helps with frame drops and disconnections. (Also known as the New Socket Loop)
-  * Low latency mode: Extending on the event based API, attempts to lower ping for other applications, like games, when streaming.
+  * Low latency mode: Extending on the event based API, attempts to lower ping for other applications, like games, when streaming. Requires a more stable connection.
 * Sources
   * Enable Browser Source Hardware Acceleration
 * Hotkeys
